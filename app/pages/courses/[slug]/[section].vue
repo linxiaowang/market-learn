@@ -144,7 +144,6 @@ useSeoMeta({
           <LessonArticle
             v-else-if="section.id === 'concepts' || section.id === 'mistakes' || section.id === 'chart'"
             :content="course[section.id]"
-            :figure-emphasis="section.id === 'chart'"
           />
 
           <section v-else-if="section.id === 'practice'">

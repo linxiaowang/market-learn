@@ -27,3 +27,7 @@ logs
 *.db
 *.db-shm
 *.db-wal
+
+# Python cache from figure generators
+__pycache__/
+*.pyc

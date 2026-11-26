@@ -20,7 +20,7 @@ const emit = defineEmits<{
       {{ question.prompt }}
     </h3>
 
-    <div class="mt-5 grid items-start gap-6 lg:grid-cols-2">
+    <div class="mt-5 space-y-6">
       <FigureSlot
         v-if="question.figure"
         :src="question.figure.src"
