@@ -1,0 +1,37 @@
+@import "@fontsource-variable/inter/wght.css";
+@import "@fontsource-variable/newsreader/opsz.css";
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme static {
+  --font-sans: "Inter Variable", "Inter", sans-serif;
+  --font-serif: "Newsreader Variable", "Newsreader", serif;
+}
+
+html {
+  font-feature-settings: "ss01" on, "cv11" on;
+}
+
+@utility lesson-prose {
+  font-family: var(--font-serif);
+  font-size: 1.125rem;
+  line-height: 1.75;
+  max-width: 65ch;
+  color: var(--ui-text);
+
+  & h2,
+  & h3 {
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--ui-text-highlighted);
+  }
+}
+
+@utility eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ui-text-muted);
+}
