@@ -11,9 +11,9 @@
 <line x1="455" y1="80" x2="455" y2="250" stroke="#F59E0B" stroke-width="1" stroke-linecap="butt" stroke-dasharray="3 3"/>
 <text x="530" y="100" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#F59E0B" text-anchor="middle" font-weight="600" >靠近前高，量缩小</text>
 <rect x="81.33333333333334" y="339.0625" width="52.888888888888886" height="30.9375" rx="1" fill="#94A3B8" fill-opacity="1" />
-<rect x="156.88888888888889" y="319.375" width="52.888888888888886" height="50.625" rx="1" fill="#F43F5E" fill-opacity="1" />
-<rect x="232.44444444444446" y="299.6875" width="52.888888888888886" height="70.3125" rx="1" fill="#F43F5E" fill-opacity="1" />
-<rect x="308.0" y="280.0" width="52.888888888888886" height="90.0" rx="1" fill="#F43F5E" fill-opacity="1" />
+<rect x="156.88888888888889" y="319.375" width="52.888888888888886" height="50.625" rx="1" fill="#10B981" fill-opacity="1" />
+<rect x="232.44444444444446" y="299.6875" width="52.888888888888886" height="70.3125" rx="1" fill="#10B981" fill-opacity="1" />
+<rect x="308.0" y="280.0" width="52.888888888888886" height="90.0" rx="1" fill="#10B981" fill-opacity="1" />
 <rect x="383.55555555555554" y="336.25" width="52.888888888888886" height="33.75" rx="1" fill="#94A3B8" fill-opacity="1" />
 <rect x="459.1111111111111" y="341.875" width="52.888888888888886" height="28.125" rx="1" fill="#94A3B8" fill-opacity="1" />
 <rect x="534.6666666666667" y="347.5" width="52.888888888888886" height="22.5" rx="1" fill="#94A3B8" fill-opacity="1" />

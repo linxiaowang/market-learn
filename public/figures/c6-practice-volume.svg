@@ -10,10 +10,10 @@
 <text x="740" y="92.4" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#9CA3AF" text-anchor="end" font-weight="400" >前高</text>
 <line x1="400" y1="70" x2="400" y2="260" stroke="#F59E0B" stroke-width="1" stroke-linecap="butt" stroke-dasharray="3 3"/>
 <text x="560" y="100" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#F59E0B" text-anchor="middle" font-weight="600" >量缩小</text>
-<rect x="82.75" y="337.8125" width="59.49999999999999" height="42.1875" rx="1" fill="#F43F5E" fill-opacity="1" />
-<rect x="167.75" y="318.125" width="59.49999999999999" height="61.875" rx="1" fill="#F43F5E" fill-opacity="1" />
-<rect x="252.75" y="298.4375" width="59.49999999999999" height="81.5625" rx="1" fill="#F43F5E" fill-opacity="1" />
-<rect x="337.75" y="290.0" width="59.49999999999999" height="90.0" rx="1" fill="#F43F5E" fill-opacity="1" />
+<rect x="82.75" y="337.8125" width="59.49999999999999" height="42.1875" rx="1" fill="#10B981" fill-opacity="1" />
+<rect x="167.75" y="318.125" width="59.49999999999999" height="61.875" rx="1" fill="#10B981" fill-opacity="1" />
+<rect x="252.75" y="298.4375" width="59.49999999999999" height="81.5625" rx="1" fill="#10B981" fill-opacity="1" />
+<rect x="337.75" y="290.0" width="59.49999999999999" height="90.0" rx="1" fill="#10B981" fill-opacity="1" />
 <rect x="422.75" y="340.625" width="59.49999999999999" height="39.375" rx="1" fill="#94A3B8" fill-opacity="1" />
 <rect x="507.75" y="354.6875" width="59.49999999999999" height="25.3125" rx="1" fill="#94A3B8" fill-opacity="1" />
 <rect x="592.75" y="360.3125" width="59.49999999999999" height="19.6875" rx="1" fill="#94A3B8" fill-opacity="1" />

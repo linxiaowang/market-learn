@@ -243,20 +243,20 @@ def fig_c2_long_short():
         text(36, 44, "同一段价格，多空盈亏方向相反", 16, INK, weight="600"),
         polyline(pts, BLUE, 2.4),
         circle(pts[1][0], pts[1][1], 4, BLUE),
-        circle(pts[2][0], pts[2][1], 4, RED),
-        circle(pts[3][0], pts[3][1], 4, GREEN),
+        circle(pts[2][0], pts[2][1], 4, GREEN),
+        circle(pts[3][0], pts[3][1], 4, RED),
         text(xs[1], pts[1][1] + 22, "100 开仓", 12, MUTED, "middle"),
-        text(xs[2], pts[2][1] - 12, "110", 12, RED, "middle", "600"),
-        text(xs[3], pts[3][1] + 22, "90", 12, GREEN, "middle", "600"),
+        text(xs[2], pts[2][1] - 12, "110", 12, GREEN, "middle", "600"),
+        text(xs[3], pts[3][1] + 22, "90", 12, RED, "middle", "600"),
         line(60, bot + 10, 520, bot + 10, LINE, 1),
         # tables
-        rect(60, 340, 330, 130, RED_SOFT, rx=8),
-        text(80, 368, "多头", 15, RED, weight="700"),
+        rect(60, 340, 330, 130, GREEN_SOFT, rx=8),
+        text(80, 368, "多头", 15, GREEN, weight="700"),
         text(80, 396, "涨到 110：赚（110−100）× 数量", 13, INK),
         text(80, 420, "跌到 90：亏（100−90）× 数量", 13, INK),
         text(80, 448, "盈亏 ≈（平仓价 − 开仓价）× 数量", 12, MUTED),
-        rect(410, 340, 330, 130, GREEN_SOFT, rx=8),
-        text(430, 368, "空头", 15, GREEN, weight="700"),
+        rect(410, 340, 330, 130, RED_SOFT, rx=8),
+        text(430, 368, "空头", 15, RED, weight="700"),
         text(430, 396, "涨到 110：亏（110−100）× 数量", 13, INK),
         text(430, 420, "跌到 90：赚（100−90）× 数量", 13, INK),
         text(430, 448, "盈亏 ≈（开仓价 − 平仓价）× 数量", 12, MUTED),
@@ -348,12 +348,12 @@ def fig_c2_leverage_math():
 
 def fig_c3_ohlc():
     # two big candles with labels
-    # yang: o=100, h=120, l=96, c=114  -> red
-    # yin: o=114, h=118, l=90, c=94 -> green
+    # yang: o=100, h=120, l=96, c=114  -> green
+    # yin: o=114, h=118, l=90, c=94 -> red
     def big_candle(cx, o, h, l, c, pmin, pmax, top, bot, width=36):
         return candle(cx, width, o, h, l, c, pmin, pmax, top, bot)
 
-    top, bot, pmin, pmax = 80, 360, 88, 124
+    top, bot, pmin, pmax = 124, 390, 88, 124
     yh, yl, yo, yc = (
         ymap(120, pmin, pmax, top, bot),
         ymap(96, pmin, pmax, top, bot),
@@ -371,28 +371,28 @@ def fig_c3_ohlc():
         text(36, 66, "本站统一用绿涨红跌（国际/加密/美股习惯）。不同软件可自定义，读的是开收关系，不是配色本身。", 12, MUTED),
         big_candle(200, 100, 120, 96, 114, pmin, pmax, top, bot),
         big_candle(520, 114, 118, 90, 94, pmin, pmax, top, bot),
-        text(200, 400, "阳线：收盘高于开盘", 14, RED, "middle", "600"),
+        text(200, 430, "阳线：收盘高于开盘", 14, GREEN, "middle", "600"),
         line(230, yh, 270, yh, MUTED, 1),
         text(276, yh + 4, "最高价", 12, MUTED),
-        line(230, yc, 270, yc, RED, 1),
-        text(276, yc + 4, "收盘价", 12, RED),
+        line(230, yc, 270, yc, GREEN, 1),
+        text(276, yc + 4, "收盘价", 12, GREEN),
         line(230, yo, 270, yo, MUTED, 1),
         text(276, yo + 4, "开盘价", 12, MUTED),
         line(230, yl, 270, yl, MUTED, 1),
         text(276, yl + 4, "最低价", 12, MUTED),
-        text(200, 80, "上影线", 11, MUTED, "middle"),
+        text(200, yh - 16, "上影线", 11, MUTED, "middle"),
         line(550, yh2, 590, yh2, MUTED, 1),
         text(596, yh2 + 4, "最高价", 12, MUTED),
         line(550, yo2, 590, yo2, MUTED, 1),
         text(596, yo2 + 4, "开盘价", 12, MUTED),
-        line(550, yc2, 590, yc2, GREEN, 1),
-        text(596, yc2 + 4, "收盘价", 12, GREEN),
+        line(550, yc2, 590, yc2, RED, 1),
+        text(596, yc2 + 4, "收盘价", 12, RED),
         line(550, yl2, 590, yl2, MUTED, 1),
         text(596, yl2 + 4, "最低价", 12, MUTED),
-        text(520, 400, "阴线：收盘低于开盘", 14, GREEN, "middle", "600"),
-        text(36, 440, "实体是开盘到收盘；影线是曾到达、但未被收盘停留的高低点。", 12, MUTED),
+        text(520, 430, "阴线：收盘低于开盘", 14, RED, "middle", "600"),
+        text(36, 470, "实体是开盘到收盘；影线是曾到达、但未被收盘停留的高低点。", 12, MUTED),
     ]
-    wrap("c3-concepts-ohlc.svg", 800, 470,
+    wrap("c3-concepts-ohlc.svg", 800, 510,
          "阳线和阴线的开高低收解剖图，本站采用绿涨红跌", "\n".join(inner))
 
 
@@ -652,13 +652,13 @@ def fig_c5_practice_retest():
     inner = [
         text(36, 44, "突破之后的回踩", 16, INK, weight="600"),
         text(36, 66, "先看价格是否在区域外侧被接受，再看回抽时发生了什么。", 13, MUTED),
-        rect(60, zy - 18, 680, 40, BLUE_SOFT, rx=3, opacity=0.85),
-        text(70, zy - 24, "原阻力区", 12, BLUE, weight="600"),
+        rect(60, zy - 18, 680, 40, RED_SOFT, rx=3, opacity=0.85),
+        text(70, zy - 24, "原阻力区", 12, RED, weight="600"),
         polyline(mapped, INK, 2.3),
         # labels
         text(mapped[3][0], mapped[3][1] - 14, "离开并在外侧停留", 12, BLUE, "middle", "600"),
         text(mapped[5][0], mapped[5][1] + 24, "回踩上沿", 12, AMBER, "middle", "600"),
-        text(mapped[7][0], mapped[7][1] - 14, "再次向上", 12, RED, "middle", "600"),
+        text(mapped[7][0], mapped[7][1] - 14, "再次向上", 12, GREEN, "middle", "600"),
         text(400, 400, "这是回踩的典型样子，不是「因为有影线所以是假突破」。", 13, MUTED, "middle"),
     ]
     wrap("c5-practice-retest.svg", 800, 430,
@@ -686,12 +686,12 @@ def fig_c6_volume_basics():
     xs = [80 + i * 75 for i in range(len(prices))]
     top, bot = 80, 260
     pts = [(xs[i], ymap(prices[i], 20, 80, top, bot)) for i in range(len(xs))]
-    colors = [RED, RED, RED, RED, RED, SLATE, SLATE, SLATE, SLATE]
+    colors = [GREEN, GREEN, GREEN, GREEN, GREEN, SLATE, SLATE, SLATE, SLATE]
     inner = [
         text(36, 44, "量价对照：看这一段热不热", 16, INK, weight="600"),
         text(36, 66, "量随推进放大，回撤时缩小，只是描述参与程度，不是下一根的预测。", 13, MUTED),
         polyline(pts, INK, 2.2),
-        text(xs[3], pts[3][1] - 14, "放量推进", 12, RED, "middle", "600"),
+        text(xs[3], pts[3][1] - 14, "放量推进", 12, GREEN, "middle", "600"),
         text(xs[6], pts[6][1] + 22, "缩量回撤", 12, MUTED, "middle", "600"),
         volume_bars(70, 300, 680, 90, vols, colors),
         text(36, 410, "成交量", 12, MUTED),
@@ -732,7 +732,7 @@ def fig_c6_episodes():
     xs = [80 + i * 75 for i in range(len(prices))]
     top, bot = 80, 250
     pts = [(xs[i], ymap(prices[i], 25, 80, top, bot)) for i in range(len(xs))]
-    colors = [RED if v >= 36 and i < 4 else (AMBER if i == 8 else SLATE) for i, v in enumerate(vols)]
+    colors = [GREEN if v >= 36 and i < 4 else (AMBER if i == 8 else SLATE) for i, v in enumerate(vols)]
     yhigh = ymap(72, 25, 80, top, bot)
     inner = [
         text(36, 44, "按时间读量价：线索可以失效", 16, INK, weight="600"),
@@ -806,7 +806,7 @@ def fig_c6_practice_volume():
         text(740, yhigh - 8, "前高", 12, MUTED, "end"),
         line(xs[4], 70, xs[4], 260, AMBER, 1, "3 3"),
         text(xs[6], 100, "量缩小", 12, AMBER, "middle", "600"),
-        volume_bars(70, 290, 680, 90, vols, [RED if i < 4 else SLATE for i in range(8)]),
+        volume_bars(70, 290, 680, 90, vols, [GREEN if i < 4 else SLATE for i in range(8)]),
     ]
     wrap("c6-practice-volume.svg", 800, 420,
          "价格靠近前高时成交量明显缩小", "\n".join(inner))
@@ -986,8 +986,8 @@ def fig_c8_two_stops():
     def panel(x, title, stop_inside, note, color):
         parts = [rect(x, 80, 350, 320, CARD, LINE, rx=8), text(x + 175, 108, title, 14, INK, "middle", "600")]
         # zone
-        parts.append(rect(x + 40, 180, 200, 70, BLUE_SOFT, rx=3, opacity=0.8))
-        parts.append(text(x + 50, 200, "支撑区", 11, BLUE, weight="600"))
+        parts.append(rect(x + 40, 180, 200, 70, GREEN_SOFT, rx=3, opacity=0.8))
+        parts.append(text(x + 50, 200, "支撑区", 11, GREEN, weight="600"))
         # price coming into zone
         pts = [(x + 50, 140), (x + 110, 160), (x + 160, 200), (x + 200, 210)]
         parts.append(polyline(pts, INK, 2))
@@ -1064,8 +1064,8 @@ def fig_c8_practice_stop():
     inner = [
         text(36, 44, "看止损放在了哪里", 16, INK, weight="600"),
         text(36, 66, "它是在失效点外侧，还是只是为了更近而放在区域里面？", 13, MUTED),
-        rect(180, 160, 440, 100, BLUE_SOFT, rx=4, opacity=0.85),
-        text(200, 184, "支撑区域", 13, BLUE, weight="600"),
+        rect(180, 160, 440, 100, GREEN_SOFT, rx=4, opacity=0.85),
+        text(200, 184, "支撑区域", 13, GREEN, weight="600"),
         # entry at top of zone
         circle(400, 170, 6, BLUE),
         text(414, 174, "入场", 13, BLUE, weight="600"),
