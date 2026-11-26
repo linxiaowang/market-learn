@@ -83,23 +83,23 @@ async function onVerify() {
 </script>
 
 <template>
-  <UContainer class="py-12 md:py-20">
-    <div class="mx-auto max-w-md">
-      <p class="eyebrow">
+  <UContainer class="py-16 md:py-24">
+    <div class="mx-auto max-w-lg border border-default bg-default px-6 py-10 md:px-10">
+      <p class="kicker">
         可选登录
       </p>
-      <h1 class="mt-3 font-serif text-3xl font-semibold tracking-tight text-highlighted">
+      <h1 class="mt-3 font-serif text-3xl font-semibold tracking-tight text-highlighted md:text-4xl">
         用邮箱验证码登录
       </h1>
-      <p class="mt-3 text-toned">
-        不设密码。不登录也可以完整看课和做练习，进度先保存在本机；登录后会合并并同步到服务器。
+      <p class="mt-4 leading-relaxed text-toned">
+        不设密码。不登录也可以完整看课和做练习，进度先保存在本机；登录后会合并并在不同设备同步。
       </p>
 
       <div
         v-if="summary.length"
         id="login-error-summary"
         ref="summaryRef"
-        class="mt-6 rounded-lg border border-error/30 bg-error/5 px-4 py-3"
+        class="mt-6 rounded-sm border border-error/30 bg-error/5 px-4 py-3"
         role="alert"
         tabindex="-1"
         aria-labelledby="login-error-title"
@@ -187,6 +187,7 @@ async function onVerify() {
             autocomplete="one-time-code"
             maxlength="6"
             size="lg"
+            class="font-num tracking-[0.3em]"
             :disabled="pending"
             :aria-describedby="codeError ? 'code-error' : undefined"
           />

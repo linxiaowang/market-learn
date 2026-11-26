@@ -53,14 +53,14 @@ function formatTime(value: number) {
 
     <div
       v-else-if="!data?.otps.length"
-      class="mt-8 rounded-xl border border-dashed border-default px-6 py-12 text-center text-muted"
+      class="mt-8 rounded-sm border border-dashed border-default px-6 py-12 text-center text-muted"
     >
       还没有验证码。请先到登录页发送一次。
     </div>
 
     <div
       v-else
-      class="mt-8 overflow-x-auto rounded-xl border border-default bg-default"
+      class="mt-8 overflow-x-auto rounded-sm border border-default bg-default"
     >
       <table class="w-full min-w-[40rem] text-left text-sm">
         <thead class="border-b border-default text-muted">

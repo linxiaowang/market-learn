@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440" role="img" aria-label="结果相近但过程质量不同的两笔盈利">
+  <rect width="100%" height="100%" fill="#F7F1E6"/>
+<text x="40" y="36" fill="#1E3A5F" font-size="16" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="start">两笔都赚了，过程不必一样</text>
+<rect x="40" y="70" width="400" height="340" fill="#FFFCF7" stroke="#D6CBB6" stroke-width="1" rx="8" ry="8"/>
+<text x="60" y="106" fill="#1E3A5F" font-size="18" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="start">过程合格的盈利</text>
+<text x="60" y="150" fill="#1C1814" font-size="14" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">在预先写好的区域附近进入</text>
+<text x="60" y="192" fill="#1C1814" font-size="14" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">止损始终留在失效处，没有被挪开</text>
+<text x="60" y="234" fill="#1C1814" font-size="14" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">按事先的离开条件离场</text>
+<text x="60" y="276" fill="#1E3A5F" font-size="14" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="start">结果：小盈  +1.2%</text>
+<text x="60" y="318" fill="#1E3A5F" font-size="14" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="start">评价：可重复的执行</text>
+<rect x="460" y="70" width="400" height="340" fill="#FFFCF7" stroke="#D6CBB6" stroke-width="1" rx="8" ry="8"/>
+<text x="480" y="106" fill="#B45309" font-size="18" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="start">过程危险的盈利</text>
+<text x="480" y="150" fill="#1C1814" font-size="14" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">价格已经离开原计划位置后追进</text>
+<text x="480" y="192" fill="#1C1814" font-size="14" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">中途取消过止损</text>
+<text x="480" y="234" fill="#1C1814" font-size="14" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">因为「已经赚了」才离开</text>
+<text x="480" y="276" fill="#B45309" font-size="14" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="start">结果：同样小盈  +1.2%</text>
+<text x="480" y="318" fill="#B45309" font-size="14" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="start">评价：下一次可能亏得大得多</text>
+</svg>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="380" viewBox="0 0 930 380" role="img" aria-label="追涨、报复交易与把运气当体系">
+  <rect width="100%" height="100%" fill="#F7F1E6"/>
+<text x="40" y="36" fill="#1E3A5F" font-size="16" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="start">三种常见偏差：让情绪或短样本覆盖计划</text>
+<rect x="40" y="70" width="270" height="280" fill="#FFFCF7" stroke="#D6CBB6" stroke-width="1" rx="8" ry="8"/>
+<text x="60" y="116" fill="#B45309" font-size="20" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="start">追涨</text>
+<text x="60" y="166" fill="#1C1814" font-size="14" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">位置已经消失，只因为走得很</text>
+<text x="60" y="194" fill="#1C1814" font-size="14" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">强就在更差的价格进入，并且</text>
+<text x="60" y="222" fill="#1C1814" font-size="14" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">常常没有新的无效条件。</text>
+<rect x="330" y="70" width="270" height="280" fill="#FFFCF7" stroke="#D6CBB6" stroke-width="1" rx="8" ry="8"/>
+<text x="350" y="116" fill="#B45309" font-size="20" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="start">报复交易</text>
+<text x="350" y="166" fill="#1C1814" font-size="14" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">上一笔刚亏或刚错过，下一笔</text>
+<text x="350" y="194" fill="#1C1814" font-size="14" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">的真正目的变成把账扳回来，</text>
+<text x="350" y="222" fill="#1C1814" font-size="14" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">仓位往往更大。</text>
+<rect x="620" y="70" width="270" height="280" fill="#FFFCF7" stroke="#D6CBB6" stroke-width="1" rx="8" ry="8"/>
+<text x="640" y="116" fill="#B45309" font-size="20" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="start">把运气当体系</text>
+<text x="640" y="166" fill="#1C1814" font-size="14" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">把一小段顺利、尤其是执行并</text>
+<text x="640" y="194" fill="#1C1814" font-size="14" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">不严谨的盈利，升级成「我已</text>
+<text x="640" y="222" fill="#1C1814" font-size="14" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">经有办法了」。</text>
+</svg>

@@ -25,12 +25,12 @@ async function onAnswered(questionId: string, choice: number) {
 
 <template>
   <div class="space-y-6">
-    <p class="text-sm text-muted">
-      练习题为占位，正式题目待撰写。
+    <p class="max-w-[42rem] text-toned">
+      先自己判断，再查看讲解。题目是为了检查这一课的概念，不是在预测行情。
     </p>
 
     <template
-      v-for="question in course.exercises"
+      v-for="(question, index) in course.exercises"
       :key="question.id"
     >
       <ImageQuestion
@@ -42,6 +42,7 @@ async function onAnswered(questionId: string, choice: number) {
       <QuizQuestion
         v-else
         :question="question"
+        :title="`选择题 ${index + 1}`"
         :saved-choice="answers[question.id]?.choice"
         @answered="onAnswered(question.id, $event)"
       />

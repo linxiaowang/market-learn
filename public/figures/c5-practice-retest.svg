@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-label="价格向上突破阻力区域并在上方停留，随后回踩上沿再向上">
+<rect width="800" height="430" fill="#F8FAFC"/>
+<rect x="10" y="10" width="780" height="410" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="36" y="44" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#1E293B" text-anchor="start" font-weight="600" >突破之后的回踩</text>
+<text x="36" y="66" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >先看价格是否在区域外侧被接受，再看回抽时发生了什么。</text>
+<rect x="60" y="169.2" width="680" height="40" rx="3" fill="#DBEAFE" fill-opacity="0.85" />
+<text x="70" y="163.2" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#2563EB" text-anchor="start" font-weight="600" >原阻力区</text>
+<polyline points="70.0,262.8 154.0,203.4 224.0,252.0 322.0,171.0 406.0,149.4 490.0,192.60000000000002 574.0,187.2 686.0,127.80000000000001" fill="none" stroke="#1E293B" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="322.0" y="157.0" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#2563EB" text-anchor="middle" font-weight="600" >离开并在外侧停留</text>
+<text x="490.0" y="216.60000000000002" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#C2410C" text-anchor="middle" font-weight="600" >回踩上沿</text>
+<text x="686.0" y="113.80000000000001" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#DC2626" text-anchor="middle" font-weight="600" >再次向上</text>
+<text x="400" y="400" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="middle" font-weight="400" >这是回踩的典型样子，不是「因为有影线所以是假突破」。</text>
+</svg>

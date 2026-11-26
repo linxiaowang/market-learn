@@ -17,11 +17,11 @@ async function onLogout() {
 </script>
 
 <template>
-  <UHeader class="border-default bg-default/90 backdrop-blur-sm">
+  <UHeader class="masthead-rule border-default bg-default/90 backdrop-blur-sm">
     <template #left>
       <NuxtLink
         to="/"
-        class="rounded-md outline-primary/25 focus-visible:outline-3"
+        class="rounded-sm outline-primary/25 focus-visible:outline-3"
       >
         <AppLogo />
       </NuxtLink>
@@ -33,14 +33,12 @@ async function onLogout() {
     />
 
     <template #right>
-      <UColorModeButton />
-
       <UButton
         v-if="!user"
         to="/login"
-        label="登录"
+        label="登录同步进度"
         color="neutral"
-        variant="outline"
+        variant="ghost"
         size="sm"
       />
 
@@ -71,7 +69,7 @@ async function onLogout() {
         <UButton
           v-if="!user"
           to="/login"
-          label="登录"
+          label="登录同步进度"
           block
         />
         <p

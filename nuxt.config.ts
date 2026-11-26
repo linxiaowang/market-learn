@@ -24,7 +24,8 @@ export default defineNuxtConfig({
 
   colorMode: {
     preference: 'light',
-    fallback: 'light'
+    fallback: 'light',
+    storageKey: 'market-learn-color-mode'
   },
 
   ui: {

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440" role="img" aria-label="用可亏金额和止损距离反推仓位">
+  <rect width="100%" height="100%" fill="#F7F1E6"/>
+<text x="40" y="36" fill="#1E3A5F" font-size="16" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="start">仓位 = 可亏金额 ÷ 每单位亏损</text>
+<rect x="40" y="70" width="840" height="120" fill="#FFFCF7" stroke="#D6CBB6" stroke-width="1" rx="8" ry="8"/>
+<text x="460" y="120" fill="#1E3A5F" font-size="32" font-family="IBM Plex Mono, Noto Sans Mono CJK SC, ui-monospace, monospace" font-weight="600" text-anchor="middle">100  ÷  1,000  =  0.1</text>
+<text x="460" y="162" fill="#5C5346" font-size="13" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="middle">可亏金额        每单位（开仓价 − 止损价）        数量</text>
+<rect x="40" y="210" width="200" height="90" fill="#FFFCF7" stroke="#D6CBB6" stroke-width="1" rx="8" ry="8"/>
+<text x="56" y="240" fill="#5C5346" font-size="12" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">账户</text>
+<text x="56" y="274" fill="#1E3A5F" font-size="16" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="start">10,000</text>
+<rect x="250" y="210" width="200" height="90" fill="#FFFCF7" stroke="#D6CBB6" stroke-width="1" rx="8" ry="8"/>
+<text x="266" y="240" fill="#5C5346" font-size="12" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">单笔最多亏 1%</text>
+<text x="266" y="274" fill="#1E3A5F" font-size="16" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="start">100</text>
+<rect x="460" y="210" width="200" height="90" fill="#FFFCF7" stroke="#D6CBB6" stroke-width="1" rx="8" ry="8"/>
+<text x="476" y="240" fill="#5C5346" font-size="12" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">开仓 50,000 / 止损 49,000</text>
+<text x="476" y="274" fill="#1E3A5F" font-size="16" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="start">每单位亏 1,000</text>
+<rect x="670" y="210" width="200" height="90" fill="#FFFCF7" stroke="#D6CBB6" stroke-width="1" rx="8" ry="8"/>
+<text x="686" y="240" fill="#5C5346" font-size="12" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">因此开</text>
+<text x="686" y="274" fill="#1E3A5F" font-size="16" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="start">0.1 个单位</text>
+<rect x="40" y="320" width="840" height="90" fill="#EFE8DB" rx="8" ry="8"/>
+<text x="60" y="356" fill="#B45309" font-size="14" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="start">错误顺序：先决定「我要 20 倍杠杆」，再给它找一个止损。</text>
+<text x="60" y="386" fill="#1C1814" font-size="14" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">正确顺序：论点 → 无效处 → 可亏金额 → 数量。杠杆只是算完之后的结果。</text>
+</svg>

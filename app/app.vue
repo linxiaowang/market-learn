@@ -6,7 +6,7 @@ useHead({
 })
 
 const title = '市场学'
-const description = '给自己用的交易基础学习站：按课表顺序学，每课含讲解骨架和练习。'
+const description = '给自己用的交易基础学习站：按九课顺序，把市场、读盘、计划和复盘学完。'
 
 useSeoMeta({
   title,
@@ -20,16 +20,19 @@ useSeoMeta({
   <UApp>
     <AppHeader />
 
-    <UMain class="bg-muted/40">
+    <UMain class="bg-muted">
       <NuxtPage />
     </UMain>
 
-    <UFooter class="border-default">
-      <template #left>
-        <p class="text-sm text-muted">
-          市场学 · 个人学习站 · 正文与配图待撰写
+    <footer class="border-t border-default bg-default">
+      <UContainer class="flex flex-col gap-1 py-8 sm:flex-row sm:items-baseline sm:justify-between">
+        <p class="font-serif text-lg text-highlighted">
+          市场学
         </p>
-      </template>
-    </UFooter>
+        <p class="text-sm text-muted">
+          个人学习站 · 强调不确定与风险 · 不保证收益
+        </p>
+      </UContainer>
+    </footer>
   </UApp>
 </template>

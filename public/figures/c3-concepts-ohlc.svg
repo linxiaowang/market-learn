@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-label="阳线和阴线的开高低收解剖图，本站采用红涨绿跌">
+<rect width="800" height="470" fill="#F8FAFC"/>
+<rect x="10" y="10" width="780" height="450" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="36" y="44" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#1E293B" text-anchor="start" font-weight="600" >一根 K 线的开、高、低、收</text>
+<text x="36" y="66" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="400" >本站示意图按华语市场常见习惯：阳线为红，阴线为绿。读的是开收关系，不是配色本身。</text>
+<line x1="200" y1="111.11111111111111" x2="200" y2="297.77777777777777" stroke="#DC2626" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="182.0" y="157.77777777777777" width="36" height="108.88888888888886" rx="1" fill="#DC2626" fill-opacity="1" />
+<line x1="520" y1="126.66666666666666" x2="520" y2="344.44444444444446" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="502.0" y="157.77777777777777" width="36" height="155.5555555555556" rx="1" fill="#059669" fill-opacity="1" />
+<text x="200" y="400" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#DC2626" text-anchor="middle" font-weight="600" >阳线：收盘高于开盘</text>
+<line x1="230" y1="111.11111111111111" x2="270" y2="111.11111111111111" stroke="#475569" stroke-width="1" stroke-linecap="butt"/>
+<text x="276" y="115.11111111111111" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="400" >最高价</text>
+<line x1="230" y1="157.77777777777777" x2="270" y2="157.77777777777777" stroke="#DC2626" stroke-width="1" stroke-linecap="butt"/>
+<text x="276" y="161.77777777777777" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#DC2626" text-anchor="start" font-weight="400" >收盘价</text>
+<line x1="230" y1="266.66666666666663" x2="270" y2="266.66666666666663" stroke="#475569" stroke-width="1" stroke-linecap="butt"/>
+<text x="276" y="270.66666666666663" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="400" >开盘价</text>
+<line x1="230" y1="297.77777777777777" x2="270" y2="297.77777777777777" stroke="#475569" stroke-width="1" stroke-linecap="butt"/>
+<text x="276" y="301.77777777777777" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="400" >最低价</text>
+<text x="200" y="80" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="400" >上影线</text>
+<line x1="550" y1="126.66666666666666" x2="590" y2="126.66666666666666" stroke="#475569" stroke-width="1" stroke-linecap="butt"/>
+<text x="596" y="130.66666666666666" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="400" >最高价</text>
+<line x1="550" y1="157.77777777777777" x2="590" y2="157.77777777777777" stroke="#475569" stroke-width="1" stroke-linecap="butt"/>
+<text x="596" y="161.77777777777777" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="400" >开盘价</text>
+<line x1="550" y1="313.33333333333337" x2="590" y2="313.33333333333337" stroke="#059669" stroke-width="1" stroke-linecap="butt"/>
+<text x="596" y="317.33333333333337" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#059669" text-anchor="start" font-weight="400" >收盘价</text>
+<line x1="550" y1="344.44444444444446" x2="590" y2="344.44444444444446" stroke="#475569" stroke-width="1" stroke-linecap="butt"/>
+<text x="596" y="348.44444444444446" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="400" >最低价</text>
+<text x="520" y="400" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#059669" text-anchor="middle" font-weight="600" >阴线：收盘低于开盘</text>
+<text x="36" y="440" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="400" >实体是开盘到收盘；影线是曾到达、但未被收盘停留的高低点。</text>
+</svg>

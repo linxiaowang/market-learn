@@ -1,65 +1,61 @@
 # Market Learn — Design System Master
 
-Verified from ui-ux-pro-max (design-system + typography/color/style domain searches).
-This is a personal adult learning site for reading courses, not a children's app and not a marketing landing page.
+Rebuilt after the first Swiss-grey implementation was rejected as generic and lifeless.
+This is a personal adult learning site for long-form Chinese reading plus teaching charts.
 
 ## Product
 - Personal trading-basics course site (Chinese UI)
 - Audience: one adult learner
 - Platform: Nuxt 4 + Nuxt UI 4 + Tailwind CSS 4
-- Pattern: curriculum index + sequential lesson reader (not a testimonial landing page)
+- Pattern: curriculum path + sequential lesson reader
 
 ## Style
-- **Minimalism & Swiss Style**
-- Light-first, dark mode supported
-- Spacious reading density, subtle motion (200–250ms), sharp borders, no decorative shadows or gradients
-- Grid-based, high contrast, essential elements only
+- **Warm-paper financial research journal**
+- Scholarly navy + citation brass on ivory paper
+- One locked light theme, polished in place of a second rough dark theme
+- Spacious reading density, 200–250ms micro-motion, hairline rules, restrained shadow
+- Not a marketing landing page, not a crypto terminal, not a default Nuxt starter
 
-## Typography (override)
-The default education pairing (Baloo 2 / Comic Neue) is for children's apps and was rejected.
-Verified alternatives used instead:
-- **Headings / lesson titles:** Newsreader (News Editorial — designed for long-form reading)
-- **UI chrome / body UI:** Inter (Minimal Swiss — documentation and tools)
-- Lesson body text also uses Newsreader for comfortable reading measure (~65ch)
-- Labels, tags, and meta use Inter, medium weight, slightly wider tracking
+## Typography
+- **Headings:** Newsreader + Songti SC / Noto Serif CJK SC
+- **Body and UI:** Inter + PingFang SC / Noto Sans CJK SC, 17px, 1.85 line-height, ~42rem measure
+- **Numbers:** `tabular-nums` throughout
+- Kickers use brass, small sans, wide tracking — not children's typography
 
-## Color (Knowledge Base / Documentation)
-Neutral grey + link blue. LMS teal was considered but is louder than needed for long reading.
+## Color
 
 | Role | Hex | Usage |
 |------|-----|-------|
-| Primary (CTA / links / progress) | `#2563EB` | Tailwind `blue-600` |
+| Primary (CTA, completed progress) | `#1E3A5F` | Navy |
 | On primary | `#FFFFFF` | |
-| Foreground | `#1E293B` | slate-800 |
-| Background | `#F8FAFC` | slate-50 |
-| Card | `#FFFFFF` | |
-| Muted | `#EAEFF3` | |
-| Muted foreground | `#475569` | slate-600 |
-| Border | `#E2E8F0` | slate-200 |
-| Destructive | `#DC2626` | |
-| Ring | `#2563EB` | |
+| Secondary / citation accent | `#B45309` | Brass, kickers, in-progress |
+| Background (paper) | `#F3EEE4` | Page canvas |
+| Card / elevated paper | `#FCFAF4` | Surfaces |
+| Foreground / ink | `#261F18` | |
+| Muted foreground | `#524A3D` | Must stay ≥ 4.5:1 on paper |
+| Border | `#D6CBB6` | Warm hairline |
+| Up / long (teaching charts, 红涨) | `#C0362C` | Always labeled in figures |
+| Down / short (teaching charts, 绿跌) | `#1B7A52` | Always labeled in figures |
+| Destructive | `#DC2626` | Errors, incorrect answers |
 
-Nuxt UI mapping: `primary: 'blue'`, `neutral: 'slate'`.
-
-Dark mode: near-black slate surfaces, same blue CTAs, body text contrast ≥ 4.5:1.
+Nuxt UI mapping: `primary: 'navy'`, `secondary: 'brass'`, `neutral: 'paper'`.
 
 ## Layout
-- Home: short intro, resume CTA, ordered course list with progress
-- Lesson: left section nav (3/12) + main column (9/12)
-- Text and figures sit side by side from `md` up; stack on small screens
-- Long-form measure is capped; do not run paragraphs edge-to-edge on large screens
-- 8px spacing rhythm; section gaps are spacious
-- Border radius stays modest (8–12px) for cards; controls can use the default Nuxt UI radius
+- Home: journal masthead with typographic progress + continue CTA; nine lessons grouped into three stages as a numbered path, not a flat card grid
+- Lesson: breadcrumb, left section nav (3/12), main column (9/12)
+- Body text is measure-capped; figures use a research-plate frame and can span the main column
+- 8px spacing rhythm; modest radius (2–4px) to stay closer to print than to soft SaaS cards
 
 ## Motion
-- Subtle hover/focus 150–250ms
-- No scroll-triggered hide/reveal of content
+- Hover on path rows and pager: 200ms color / 1–2px translate
 - Honor `prefers-reduced-motion`
+- No scroll-triggered hide/reveal of content
 
 ## Anti-patterns
 - Children's typography or playful candy palettes
-- Nuxt starter green theme
-- Neon / terminal / “crypto dashboard” look
+- Nuxt starter green, default sky-blue-on-slate-50
+- Neon / terminal / crypto dashboard look
 - AI purple-pink gradients
 - Emoji used as icons (use Lucide)
-- Placeholder-only form labels
+- Dual unpolished light/dark themes
+- Placeholder blocks or “待撰写” copy in the reader

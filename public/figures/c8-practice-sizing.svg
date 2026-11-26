@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="380" viewBox="0 0 920 380" role="img" aria-label="练习：根据可亏金额和止损距离计算仓位">
+  <rect width="100%" height="100%" fill="#F7F1E6"/>
+<text x="40" y="36" fill="#1E3A5F" font-size="16" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="start">练习：用图中数字计算仓位</text>
+<rect x="40" y="80" width="270" height="120" fill="#FFFCF7" stroke="#D6CBB6" stroke-width="1" rx="8" ry="8"/>
+<text x="64" y="124" fill="#5C5346" font-size="13" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">账户资金</text>
+<text x="64" y="164" fill="#1E3A5F" font-size="20" font-family="IBM Plex Mono, Noto Sans Mono CJK SC, ui-monospace, monospace" font-weight="600" text-anchor="start">8,000</text>
+<rect x="330" y="80" width="270" height="120" fill="#FFFCF7" stroke="#D6CBB6" stroke-width="1" rx="8" ry="8"/>
+<text x="354" y="124" fill="#5C5346" font-size="13" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">单笔风险上限</text>
+<text x="354" y="164" fill="#1E3A5F" font-size="20" font-family="IBM Plex Mono, Noto Sans Mono CJK SC, ui-monospace, monospace" font-weight="600" text-anchor="start">1%  =  80</text>
+<rect x="620" y="80" width="270" height="120" fill="#FFFCF7" stroke="#D6CBB6" stroke-width="1" rx="8" ry="8"/>
+<text x="644" y="124" fill="#5C5346" font-size="13" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">计划开仓价</text>
+<text x="644" y="164" fill="#1E3A5F" font-size="20" font-family="IBM Plex Mono, Noto Sans Mono CJK SC, ui-monospace, monospace" font-weight="600" text-anchor="start">2,400</text>
+<rect x="40" y="220" width="270" height="120" fill="#FFFCF7" stroke="#D6CBB6" stroke-width="1" rx="8" ry="8"/>
+<text x="64" y="264" fill="#5C5346" font-size="13" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">结构失效止损价</text>
+<text x="64" y="304" fill="#1E3A5F" font-size="20" font-family="IBM Plex Mono, Noto Sans Mono CJK SC, ui-monospace, monospace" font-weight="600" text-anchor="start">2,000</text>
+<rect x="330" y="220" width="270" height="120" fill="#FFFCF7" stroke="#D6CBB6" stroke-width="1" rx="8" ry="8"/>
+<text x="354" y="264" fill="#5C5346" font-size="13" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">每单位亏损</text>
+<text x="354" y="304" fill="#1E3A5F" font-size="20" font-family="IBM Plex Mono, Noto Sans Mono CJK SC, ui-monospace, monospace" font-weight="600" text-anchor="start">400</text>
+<rect x="620" y="220" width="270" height="120" fill="#FFFCF7" stroke="#D6CBB6" stroke-width="1" rx="8" ry="8"/>
+<text x="644" y="264" fill="#5C5346" font-size="13" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="normal" text-anchor="start">仓位数量</text>
+<text x="644" y="304" fill="#1E3A5F" font-size="20" font-family="IBM Plex Mono, Noto Sans Mono CJK SC, ui-monospace, monospace" font-weight="600" text-anchor="start">80  ÷  400  =  ？</text>
+</svg>

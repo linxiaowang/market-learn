@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import type { PlaceholderQuestion } from '#shared/curriculum'
+import type { Question } from '#shared/curriculum'
 
 const props = withDefaults(defineProps<{
-  question: PlaceholderQuestion
+  question: Question
   savedChoice?: number
   embedded?: boolean
   title?: string
@@ -45,19 +45,32 @@ function retry() {
   submitted.value = false
   error.value = ''
 }
+
+function optionClass(index: number) {
+  if (submitted.value && index === props.question.answerIndex) {
+    return 'border-success bg-success/5'
+  }
+  if (submitted.value && index === selected.value) {
+    return 'border-error bg-error/5'
+  }
+  if (!submitted.value && index === selected.value) {
+    return 'border-primary bg-primary/5'
+  }
+  return 'border-default hover:border-accented hover:bg-muted/80'
+}
 </script>
 
 <template>
-  <article :class="embedded ? '' : 'rounded-xl border border-default bg-default p-5 md:p-6'">
+  <article :class="embedded ? '' : 'rounded-sm border border-default bg-default p-5 md:p-6'">
     <p
       v-if="!embedded"
-      class="eyebrow"
+      class="kicker"
     >
       {{ title }}
     </p>
     <h3
       v-if="!embedded"
-      class="mt-2 font-serif text-lg font-semibold text-highlighted"
+      class="mt-3 font-serif text-xl font-semibold tracking-tight text-highlighted"
     >
       {{ question.prompt }}
     </h3>
@@ -72,7 +85,7 @@ function retry() {
     </div>
 
     <fieldset
-      class="mt-4 space-y-2"
+      class="mt-5 space-y-2.5"
       :disabled="submitted"
     >
       <legend class="sr-only">
@@ -81,12 +94,8 @@ function retry() {
       <label
         v-for="(option, index) in question.options"
         :key="index"
-        class="flex cursor-pointer items-start gap-3 rounded-lg border border-default px-3 py-3 transition-colors duration-200 hover:bg-muted/70"
-        :class="submitted && index === question.answerIndex
-          ? 'border-primary bg-primary/5'
-          : submitted && index === selected
-            ? 'border-error bg-error/5'
-            : ''"
+        class="flex cursor-pointer items-start gap-3 rounded-sm border px-3.5 py-3 transition-colors duration-200"
+        :class="optionClass(index)"
       >
         <input
           v-model="selected"
@@ -96,11 +105,11 @@ function retry() {
           :value="index"
           :aria-describedby="error ? errorId : undefined"
         >
-        <span>{{ option }}</span>
+        <span class="leading-relaxed">{{ option }}</span>
       </label>
     </fieldset>
 
-    <div class="mt-4 flex flex-wrap items-center gap-3">
+    <div class="mt-5 flex flex-wrap items-center gap-3">
       <UButton
         v-if="!submitted"
         label="提交"
@@ -117,13 +126,14 @@ function retry() {
 
     <div
       v-if="submitted"
-      class="mt-4 rounded-lg bg-muted px-4 py-3"
+      class="mt-5 rounded-sm border px-4 py-3"
+      :class="isCorrect ? 'border-success/25 bg-success/5' : 'border-error/25 bg-error/5'"
       role="status"
     >
       <p class="font-medium text-highlighted">
         {{ isCorrect ? '回答正确' : '回答不正确' }}
       </p>
-      <p class="mt-1 text-sm text-muted">
+      <p class="mt-1 text-sm leading-relaxed text-toned">
         {{ question.explanation }}
       </p>
     </div>

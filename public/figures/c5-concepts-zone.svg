@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="细线几乎没有一根精确碰上，而有宽度的区域多次被触及">
+<rect width="800" height="420" fill="#F8FAFC"/>
+<rect x="10" y="10" width="780" height="400" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+<line x1="50" y1="215.0" x2="300" y2="215.0" stroke="#C2410C" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="36" y="44" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#1E293B" text-anchor="start" font-weight="600" >位置是区域，不是一根线</text>
+<text x="36" y="66" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >相近的反应点应看成一条带子，而不是对准某一根影线的尖端。</text>
+<text x="180" y="100" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#1E293B" text-anchor="middle" font-weight="600" >画成细线</text>
+<text x="560" y="100" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#1E293B" text-anchor="middle" font-weight="600" >画成区域</text>
+<polyline points="50.0,220.0 84.5,145.0 107.5,210.0 142.0,140.0 176.5,225.0 211.0,170.0 245.49999999999997,215.0 280.0,150.0" fill="none" stroke="#1E293B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="175" y="380" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="400" >很少「完美碰到」</text>
+<rect x="430" y="193.0" width="290" height="44" rx="2" fill="#DBEAFE" fill-opacity="0.85" />
+<polyline points="430.0,220.0 464.5,145.0 487.5,210.0 522.0,140.0 556.5,225.0 591.0,170.0 625.5,215.0 660.0,150.0" fill="none" stroke="#1E293B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="575" y="380" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#2563EB" text-anchor="middle" font-weight="600" >几次反应都落在带子里</text>
+</svg>

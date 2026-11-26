@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import type { PlaceholderQuestion } from '#shared/curriculum'
+import type { Question } from '#shared/curriculum'
 
 defineProps<{
-  question: PlaceholderQuestion
+  question: Question
   savedChoice?: number
 }>()
 
@@ -12,16 +12,21 @@ const emit = defineEmits<{
 </script>
 
 <template>
-  <article class="rounded-xl border border-default bg-default p-5 md:p-6">
-    <p class="eyebrow">
+  <article class="rounded-sm border border-default bg-default p-5 md:p-6">
+    <p class="kicker">
       看图题
     </p>
-    <h3 class="mt-2 font-serif text-lg font-semibold text-highlighted">
+    <h3 class="mt-3 font-serif text-xl font-semibold tracking-tight text-highlighted">
       {{ question.prompt }}
     </h3>
 
-    <div class="mt-5 grid items-start gap-6 md:grid-cols-2">
-      <FigureSlot caption="配图占位，待上传" />
+    <div class="mt-5 grid items-start gap-6 lg:grid-cols-2">
+      <FigureSlot
+        v-if="question.figure"
+        :src="question.figure.src"
+        :alt="question.figure.alt"
+        :caption="question.figure.caption"
+      />
       <QuizQuestion
         embedded
         :question="question"

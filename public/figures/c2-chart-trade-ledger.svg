@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-label="一笔多头交易的账单：价差盈利 200，手续费 10.10，资金费 1，净盈利 188.90">
+<rect width="800" height="430" fill="#F8FAFC"/>
+<rect x="10" y="10" width="780" height="410" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="36" y="44" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#1E293B" text-anchor="start" font-weight="600" >把一笔多单的账列全</text>
+<text x="36" y="66" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >5 倍杠杆多头的近似账单。重点是把每一项都列出来。</text>
+<rect x="60" y="90" width="360" height="300" rx="8" fill="#FFFFFF" stroke="#E2E8F0" fill-opacity="1" />
+<text x="80" y="126" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" fill="#1E293B" text-anchor="start" font-weight="600" >线性结算（近似）</text>
+<text x="80" y="160" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >开仓价 / 平仓价</text>
+<text x="400" y="160" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#1E293B" text-anchor="end" font-weight="600" >50,000 → 51,000</text>
+<line x1="80" y1="172" x2="400" y2="172" stroke="#E2E8F0" stroke-width="1" stroke-linecap="butt"/>
+<text x="80" y="196" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >数量 / 名义价值</text>
+<text x="400" y="196" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#1E293B" text-anchor="end" font-weight="600" >0.20  /  10,000</text>
+<line x1="80" y1="208" x2="400" y2="208" stroke="#E2E8F0" stroke-width="1" stroke-linecap="butt"/>
+<text x="80" y="232" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >价差盈亏</text>
+<text x="400" y="232" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#1E293B" text-anchor="end" font-weight="600" >+200.00</text>
+<line x1="80" y1="244" x2="400" y2="244" stroke="#E2E8F0" stroke-width="1" stroke-linecap="butt"/>
+<text x="80" y="268" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >开平手续费（0.05%）</text>
+<text x="400" y="268" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#1E293B" text-anchor="end" font-weight="600" >−10.10</text>
+<line x1="80" y1="280" x2="400" y2="280" stroke="#E2E8F0" stroke-width="1" stroke-linecap="butt"/>
+<text x="80" y="304" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >资金费（+0.01%，多头付）</text>
+<text x="400" y="304" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#1E293B" text-anchor="end" font-weight="600" >−1.00</text>
+<line x1="80" y1="316" x2="400" y2="316" stroke="#E2E8F0" stroke-width="1" stroke-linecap="butt"/>
+<text x="80" y="350" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#1E293B" text-anchor="start" font-weight="600" >净结果</text>
+<text x="400" y="350" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#059669" text-anchor="end" font-weight="700" >+188.90</text>
+<rect x="450" y="110" width="300" height="240" rx="8" fill="#F1F5F9" fill-opacity="1" />
+<text x="470" y="150" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#475569" text-anchor="start" font-weight="400" >不要只看</text>
+<text x="470" y="186" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#1E293B" text-anchor="start" font-weight="700" >价格涨了 1,000</text>
+<text x="470" y="230" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >5 倍杠杆、保证金约 2,000</text>
+<text x="470" y="254" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >费用会改写口袋里的数字</text>
+<text x="470" y="290" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="400" >不同平台的费率会有差异，</text>
+<text x="470" y="310" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="400" >重点是每一项都要列出来。</text>
+</svg>

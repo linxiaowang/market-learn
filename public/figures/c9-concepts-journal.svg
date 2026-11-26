@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" role="img" aria-label="复盘记录把计划、执行、结果分成三栏">
+<rect width="800" height="380" fill="#F8FAFC"/>
+<rect x="10" y="10" width="780" height="360" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="36" y="44" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#1E293B" text-anchor="start" font-weight="600" >记录时把三件事分开写</text>
+<text x="36" y="66" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >混成一句「这笔不好」，赚了的坏习惯和亏了的好计划都会看不清。</text>
+<rect x="40" y="100" width="230" height="230" rx="8" fill="#F1F5F9" fill-opacity="1" />
+<text x="155" y="150" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#1E293B" text-anchor="middle" font-weight="700" >计划</text>
+<text x="155" y="196" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#475569" text-anchor="middle" font-weight="400" >开仓前写下：</text>
+<text x="155" y="224" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#475569" text-anchor="middle" font-weight="400" >论点、无效条件、</text>
+<text x="155" y="252" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#475569" text-anchor="middle" font-weight="400" >仓位、止损和目标</text>
+<rect x="285" y="100" width="230" height="230" rx="8" fill="#F1F5F9" fill-opacity="1" />
+<text x="400" y="150" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#1E293B" text-anchor="middle" font-weight="700" >执行</text>
+<text x="400" y="196" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#475569" text-anchor="middle" font-weight="400" >实际成交价</text>
+<text x="400" y="224" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#475569" text-anchor="middle" font-weight="400" >有没有改止损、</text>
+<text x="400" y="252" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#475569" text-anchor="middle" font-weight="400" >加仓或提前离开</text>
+<rect x="530" y="100" width="230" height="230" rx="8" fill="#F1F5F9" fill-opacity="1" />
+<text x="645" y="150" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#1E293B" text-anchor="middle" font-weight="700" >结果</text>
+<text x="645" y="196" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#475569" text-anchor="middle" font-weight="400" >最后赚亏多少</text>
+<text x="645" y="224" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#475569" text-anchor="middle" font-weight="400" >最好按 R 来记</text>
+<text x="645" y="252" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#475569" text-anchor="middle" font-weight="400" >不要和过程混写</text>
+</svg>
