@@ -95,9 +95,17 @@ useSeoMeta({
         <p class="kicker">
           第 {{ course.order }} / 9 课 · {{ section.title }}
         </p>
-        <h1 class="mt-3 font-serif text-3xl font-semibold tracking-tight text-highlighted md:text-5xl md:leading-tight">
-          {{ course.title }}
-        </h1>
+        <div class="mt-4 flex items-start gap-4">
+          <div class="mt-1 hidden size-14 shrink-0 items-center justify-center rounded-xl border border-default bg-elevated shadow-[inset_0_1px_0_rgb(255_255_255_/_0.08)] sm:flex">
+            <CourseIcon
+              :slug="course.slug"
+              class="size-8"
+            />
+          </div>
+          <h1 class="text-3xl font-semibold tracking-tight text-highlighted md:text-5xl md:leading-tight">
+            {{ course.title }}
+          </h1>
+        </div>
         <div
           class="mt-6 h-1 overflow-hidden rounded-full bg-accented"
           role="progressbar"
@@ -118,7 +126,7 @@ useSeoMeta({
             class="space-y-8"
           >
             <div>
-              <h2 class="font-serif text-2xl font-semibold tracking-tight text-highlighted">
+              <h2 class="text-2xl font-semibold tracking-tight text-highlighted">
                 要掌握什么
               </h2>
               <p class="mt-4 max-w-[42rem] text-lg leading-relaxed text-toned">
@@ -131,7 +139,7 @@ useSeoMeta({
                 :key="item"
                 class="flex gap-4 border-t border-default pt-4"
               >
-                <span class="font-serif font-num text-2xl text-secondary">
+                <span class="font-num text-2xl font-semibold text-primary">
                   {{ String(index + 1).padStart(2, '0') }}
                 </span>
                 <p class="pt-1 leading-relaxed text-highlighted">
@@ -147,7 +155,7 @@ useSeoMeta({
           />
 
           <section v-else-if="section.id === 'practice'">
-            <h2 class="font-serif text-2xl font-semibold tracking-tight text-highlighted">
+            <h2 class="text-2xl font-semibold tracking-tight text-highlighted">
               练习
             </h2>
             <p class="mt-4 max-w-[42rem] text-lg leading-relaxed text-toned">

@@ -19,7 +19,7 @@ defineProps<{
     >
       <h3
         v-if="block.heading"
-        class="font-serif text-2xl font-semibold tracking-tight text-highlighted"
+        class="text-2xl font-semibold tracking-tight text-highlighted"
       >
         {{ block.heading }}
       </h3>
@@ -35,10 +35,10 @@ defineProps<{
 
       <div
         v-if="block.callout"
-        class="max-w-[42rem] rounded-sm border px-4 py-3 text-sm leading-relaxed"
+        class="max-w-[42rem] rounded-xl border px-4 py-3 text-sm leading-relaxed text-highlighted"
         :class="block.callout.tone === 'warn'
-          ? 'border-error/25 bg-error/5 text-highlighted'
-          : 'border-secondary/25 bg-secondary/5 text-highlighted'"
+          ? 'border-error/25 bg-error/10'
+          : 'border-primary/20 bg-primary/5'"
       >
         {{ block.callout.text }}
       </div>

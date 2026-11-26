@@ -1,7 +1,8 @@
 # Market Learn — Design System Master
 
-Rebuilt after the first Swiss-grey implementation was rejected as generic and lifeless.
-This is a personal adult learning site for long-form Chinese reading plus teaching charts.
+Rebuilt after the warm-paper journal look was rejected as too plain, with careless typography-as-icons and a red-up / green-down chart convention that did not match the learner's habit.
+
+This is a personal adult learning site for long-form Chinese reading plus teaching charts. The visual language is a **dark financial terminal crossed with a modern learning product**: the restraint of TradingView, Linear, Vercel, and Stripe Dark — not a plain document, and not a neon crypto dashboard.
 
 ## Product
 - Personal trading-basics course site (Chinese UI)
@@ -10,52 +11,56 @@ This is a personal adult learning site for long-form Chinese reading plus teachi
 - Pattern: curriculum path + sequential lesson reader
 
 ## Style
-- **Warm-paper financial research journal**
-- Scholarly navy + citation brass on ivory paper
-- One locked light theme, polished in place of a second rough dark theme
-- Spacious reading density, 200–250ms micro-motion, hairline rules, restrained shadow
-- Not a marketing landing page, not a crypto terminal, not a default Nuxt starter
+- Deep charcoal / obsidian canvas with layered cards, 1px hairline borders, inset top highlights, and restrained ambient glow
+- One locked dark theme
+- Spacious reading density, 200–250ms micro-motion, hover lift and border glow on course cards
+- Custom dual-color linear SVG icon system for the mark, nine courses, and section navigation — no letter-block logos, no bare numbered rows
 
 ## Typography
-- **Headings:** Newsreader + Songti SC / Noto Serif CJK SC
-- **Body and UI:** Inter + PingFang SC / Noto Sans CJK SC, 17px, 1.85 line-height, ~42rem measure
+- **UI and headings:** Inter + PingFang SC / Noto Sans CJK SC, tight tracking on large titles
+- **Body:** 17px, 1.85 line-height, ~42rem measure, `#E5E7EB` / `#9CA3AF`
 - **Numbers:** `tabular-nums` throughout
-- Kickers use brass, small sans, wide tracking — not children's typography
+- Kickers use ice cyan, small sans, wide tracking, uppercase Latin or compact Chinese stage labels
 
 ## Color
 
 | Role | Hex | Usage |
 |------|-----|-------|
-| Primary (CTA, completed progress) | `#1E3A5F` | Navy |
-| On primary | `#FFFFFF` | |
-| Secondary / citation accent | `#B45309` | Brass, kickers, in-progress |
-| Background (paper) | `#F3EEE4` | Page canvas |
-| Card / elevated paper | `#FCFAF4` | Surfaces |
-| Foreground / ink | `#261F18` | |
-| Muted foreground | `#524A3D` | Must stay ≥ 4.5:1 on paper |
-| Border | `#D6CBB6` | Warm hairline |
-| Up / long (teaching charts, 红涨) | `#C0362C` | Always labeled in figures |
-| Down / short (teaching charts, 绿跌) | `#1B7A52` | Always labeled in figures |
-| Destructive | `#DC2626` | Errors, incorrect answers |
+| Canvas | `#0B0F17` | Page background |
+| Card / elevated | `#111827` / `#141B29` | Surfaces, glass cards |
+| Border | `rgba(255,255,255,0.08)` | Hairline + inset highlight |
+| Foreground | `#E5E7EB` | Body and titles |
+| Muted foreground | `#9CA3AF` | Captions, meta; keep readable on canvas |
+| Primary / ice cyan | `#22D3EE` | CTA, progress, kickers |
+| Secondary / amber | `#F59E0B` | In-progress accents |
+| Up / long / support / profit (绿涨) | `#10B981` / `#22C55E` | Yang candles, bids, longs |
+| Down / short / resistance / loss (红跌) | `#F43F5E` / `#EF4444` | Yin candles, asks, shorts |
+| Destructive | `#F43F5E` | Errors, incorrect answers |
 
-Nuxt UI mapping: `primary: 'navy'`, `secondary: 'brass'`, `neutral: 'paper'`.
+Software may customize candle colors. This site uses **绿涨红跌** (international / crypto / US habit) and labels that convention in the candle lesson and on teaching plates.
+
+Nuxt UI mapping: `primary: 'cyan'`, `secondary: 'amber'`, `neutral: 'ink'`, `success: 'emerald'`, `error: 'rose'`.
 
 ## Layout
-- Home: journal masthead with typographic progress + continue CTA; nine lessons grouped into three stages as a numbered path, not a flat card grid
-- Lesson: breadcrumb, left section nav (3/12), main column (9/12)
-- Body text is measure-capped; figures use a research-plate frame and can span the main column
-- 8px spacing rhythm; modest radius (2–4px) to stay closer to print than to soft SaaS cards
+- Home: atmospheric hero (grid + candle motif) with a progress dashboard (ring, section counts, continue CTA, three-stage milestones); nine lessons as icon cards grouped into 基础认知 / 读盘核心 / 交易系统
+- Lesson: breadcrumb, sticky left section nav with current-section indicator bar (3/12), main column (9/12)
+- Body text is measure-capped; figures use a terminal chart frame (tag, dark plate, caption) and span the main column
+- 8px spacing rhythm; 12–16px radius on cards
 
 ## Motion
-- Hover on path rows and pager: 200ms color / 1–2px translate
+- Course cards: 200ms lift + cyan border glow
+- Pager and option cards: 200ms color / 1–2px translate
 - Honor `prefers-reduced-motion`
 - No scroll-triggered hide/reveal of content
 
 ## Anti-patterns
+- Warm-paper document look, crude character-block logos, or bare “01” path rows without icons
 - Children's typography or playful candy palettes
 - Nuxt starter green, default sky-blue-on-slate-50
-- Neon / terminal / crypto dashboard look
+- Neon / unreadable crypto-dashboard clutter
 - AI purple-pink gradients
-- Emoji used as icons (use Lucide)
+- Emoji used as icons (use the custom SVG set or Lucide)
 - Dual unpolished light/dark themes
+- 红涨绿跌 in copy or figures
 - Placeholder blocks or “待撰写” copy in the reader
+- Grey, low-contrast teaching SVGs

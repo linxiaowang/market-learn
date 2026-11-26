@@ -19,7 +19,7 @@ const next = computed(() => getAdjacentLesson(props.course.slug, props.sectionId
     <NuxtLink
       v-if="prev"
       :to="lessonPath(prev.course.slug, prev.section.id)"
-      class="group rounded-sm border border-default bg-default px-4 py-4 transition-colors duration-200 hover:border-accented hover:bg-elevated"
+      class="group rounded-xl border border-default bg-elevated/60 px-4 py-4 transition duration-200 hover:-translate-y-0.5 hover:border-primary/40 hover:bg-elevated"
     >
       <p class="text-xs text-muted">
         上一节
@@ -36,7 +36,7 @@ const next = computed(() => getAdjacentLesson(props.course.slug, props.sectionId
     <NuxtLink
       v-else
       to="/"
-      class="rounded-sm border border-default bg-default px-4 py-4 transition-colors duration-200 hover:border-accented hover:bg-elevated"
+      class="rounded-xl border border-default bg-elevated/60 px-4 py-4 transition duration-200 hover:-translate-y-0.5 hover:border-primary/40 hover:bg-elevated"
     >
       <p class="text-xs text-muted">
         上一节
@@ -49,7 +49,7 @@ const next = computed(() => getAdjacentLesson(props.course.slug, props.sectionId
     <NuxtLink
       v-if="next"
       :to="lessonPath(next.course.slug, next.section.id)"
-      class="group rounded-sm border border-primary bg-primary px-4 py-4 text-inverted"
+      class="group rounded-xl border border-primary bg-primary px-4 py-4 text-inverted shadow-[0_10px_30px_rgb(34_211_238_/_0.18)] transition duration-200 hover:-translate-y-0.5"
     >
       <p class="text-xs text-inverted/70">
         {{ next.course.slug === course.slug ? '下一节' : '下一课' }}

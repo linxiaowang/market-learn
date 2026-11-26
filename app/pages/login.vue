@@ -83,138 +83,140 @@ async function onVerify() {
 </script>
 
 <template>
-  <UContainer class="py-16 md:py-24">
-    <div class="mx-auto max-w-lg border border-default bg-default px-6 py-10 md:px-10">
-      <p class="kicker">
-        可选登录
-      </p>
-      <h1 class="mt-3 font-serif text-3xl font-semibold tracking-tight text-highlighted md:text-4xl">
-        用邮箱验证码登录
-      </h1>
-      <p class="mt-4 leading-relaxed text-toned">
-        不设密码。不登录也可以完整看课和做练习，进度先保存在本机；登录后会合并并在不同设备同步。
-      </p>
+  <div class="hero-atmosphere">
+    <UContainer class="py-16 md:py-24">
+      <div class="glass-card mx-auto max-w-lg rounded-2xl px-6 py-10 md:px-10">
+        <p class="kicker">
+          可选登录
+        </p>
+        <h1 class="mt-3 text-3xl font-semibold tracking-tight text-highlighted md:text-4xl">
+          用邮箱验证码登录
+        </h1>
+        <p class="mt-4 leading-relaxed text-toned">
+          不设密码。不登录也可以完整看课和做练习，进度先保存在本机；登录后会合并并在不同设备同步。
+        </p>
 
-      <div
-        v-if="summary.length"
-        id="login-error-summary"
-        ref="summaryRef"
-        class="mt-6 rounded-sm border border-error/30 bg-error/5 px-4 py-3"
-        role="alert"
-        tabindex="-1"
-        aria-labelledby="login-error-title"
-      >
-        <h2
-          id="login-error-title"
-          class="font-medium text-highlighted"
+        <div
+          v-if="summary.length"
+          id="login-error-summary"
+          ref="summaryRef"
+          class="mt-6 rounded-xl border border-error/30 bg-error/5 px-4 py-3"
+          role="alert"
+          tabindex="-1"
+          aria-labelledby="login-error-title"
         >
-          请检查以下内容
-        </h2>
-        <ul class="mt-2 list-disc space-y-1 pl-5 text-sm">
-          <li
-            v-for="item in summary"
-            :key="item"
+          <h2
+            id="login-error-title"
+            class="font-medium text-highlighted"
           >
-            <a
-              class="text-error underline-offset-2 hover:underline"
-              :href="step === 'code' ? '#code' : '#email'"
-            >{{ item }}</a>
-          </li>
-        </ul>
+            请检查以下内容
+          </h2>
+          <ul class="mt-2 list-disc space-y-1 pl-5 text-sm">
+            <li
+              v-for="item in summary"
+              :key="item"
+            >
+              <a
+                class="text-error underline-offset-2 hover:underline"
+                :href="step === 'code' ? '#code' : '#email'"
+              >{{ item }}</a>
+            </li>
+          </ul>
+        </div>
+
+        <form
+          v-if="step === 'email'"
+          class="mt-8 space-y-4"
+          @submit.prevent="onRequestCode"
+        >
+          <UFormField
+            label="邮箱"
+            name="email"
+            required
+            :error="emailError"
+          >
+            <UInput
+              id="email"
+              v-model="email"
+              type="email"
+              autocomplete="email"
+              inputmode="email"
+              placeholder="you@example.com"
+              size="lg"
+              :disabled="pending"
+              :aria-describedby="emailError ? 'email-error' : undefined"
+            />
+          </UFormField>
+          <p
+            v-if="emailError"
+            id="email-error"
+            class="sr-only"
+          >
+            {{ emailError }}
+          </p>
+          <UButton
+            type="submit"
+            size="lg"
+            :loading="pending"
+            label="发送验证码"
+            block
+          />
+        </form>
+
+        <form
+          v-else
+          class="mt-8 space-y-4"
+          @submit.prevent="onVerify"
+        >
+          <p class="text-sm text-muted">
+            验证码已发往 {{ email }}
+            <span v-if="delivery === 'dev'">。开发模式：验证码写在服务器日志里，也可打开 <NuxtLink
+              to="/dev/otp"
+              class="text-primary underline-offset-2 hover:underline"
+            >/dev/otp</NuxtLink> 查看。</span>
+          </p>
+          <UFormField
+            label="6 位验证码"
+            name="code"
+            required
+            :error="codeError"
+          >
+            <UInput
+              id="code"
+              v-model="code"
+              inputmode="numeric"
+              autocomplete="one-time-code"
+              maxlength="6"
+              size="lg"
+              class="font-num tracking-[0.3em]"
+              :disabled="pending"
+              :aria-describedby="codeError ? 'code-error' : undefined"
+            />
+          </UFormField>
+          <p
+            v-if="codeError"
+            id="code-error"
+            class="sr-only"
+          >
+            {{ codeError }}
+          </p>
+          <UButton
+            type="submit"
+            size="lg"
+            :loading="pending"
+            label="登录"
+            block
+          />
+          <UButton
+            type="button"
+            color="neutral"
+            variant="ghost"
+            :disabled="pending"
+            label="返回修改邮箱"
+            @click="step = 'email'"
+          />
+        </form>
       </div>
-
-      <form
-        v-if="step === 'email'"
-        class="mt-8 space-y-4"
-        @submit.prevent="onRequestCode"
-      >
-        <UFormField
-          label="邮箱"
-          name="email"
-          required
-          :error="emailError"
-        >
-          <UInput
-            id="email"
-            v-model="email"
-            type="email"
-            autocomplete="email"
-            inputmode="email"
-            placeholder="you@example.com"
-            size="lg"
-            :disabled="pending"
-            :aria-describedby="emailError ? 'email-error' : undefined"
-          />
-        </UFormField>
-        <p
-          v-if="emailError"
-          id="email-error"
-          class="sr-only"
-        >
-          {{ emailError }}
-        </p>
-        <UButton
-          type="submit"
-          size="lg"
-          :loading="pending"
-          label="发送验证码"
-          block
-        />
-      </form>
-
-      <form
-        v-else
-        class="mt-8 space-y-4"
-        @submit.prevent="onVerify"
-      >
-        <p class="text-sm text-muted">
-          验证码已发往 {{ email }}
-          <span v-if="delivery === 'dev'">。开发模式：验证码写在服务器日志里，也可打开 <NuxtLink
-            to="/dev/otp"
-            class="text-primary underline-offset-2 hover:underline"
-          >/dev/otp</NuxtLink> 查看。</span>
-        </p>
-        <UFormField
-          label="6 位验证码"
-          name="code"
-          required
-          :error="codeError"
-        >
-          <UInput
-            id="code"
-            v-model="code"
-            inputmode="numeric"
-            autocomplete="one-time-code"
-            maxlength="6"
-            size="lg"
-            class="font-num tracking-[0.3em]"
-            :disabled="pending"
-            :aria-describedby="codeError ? 'code-error' : undefined"
-          />
-        </UFormField>
-        <p
-          v-if="codeError"
-          id="code-error"
-          class="sr-only"
-        >
-          {{ codeError }}
-        </p>
-        <UButton
-          type="submit"
-          size="lg"
-          :loading="pending"
-          label="登录"
-          block
-        />
-        <UButton
-          type="button"
-          color="neutral"
-          variant="ghost"
-          :disabled="pending"
-          label="返回修改邮箱"
-          @click="step = 'email'"
-        />
-      </form>
-    </div>
-  </UContainer>
+    </UContainer>
+  </div>
 </template>

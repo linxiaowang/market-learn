@@ -48,20 +48,20 @@ function retry() {
 
 function optionClass(index: number) {
   if (submitted.value && index === props.question.answerIndex) {
-    return 'border-success bg-success/5'
+    return 'border-success bg-success/10 text-highlighted'
   }
   if (submitted.value && index === selected.value) {
-    return 'border-error bg-error/5'
+    return 'border-error bg-error/10 text-highlighted'
   }
   if (!submitted.value && index === selected.value) {
-    return 'border-primary bg-primary/5'
+    return 'border-primary bg-primary/10 text-highlighted'
   }
-  return 'border-default hover:border-accented hover:bg-muted/80'
+  return 'border-default hover:border-primary/40 hover:bg-elevated'
 }
 </script>
 
 <template>
-  <article :class="embedded ? '' : 'rounded-sm border border-default bg-default p-5 md:p-6'">
+  <article :class="embedded ? '' : 'glass-card rounded-xl p-5 md:p-6'">
     <p
       v-if="!embedded"
       class="kicker"
@@ -70,7 +70,7 @@ function optionClass(index: number) {
     </p>
     <h3
       v-if="!embedded"
-      class="mt-3 font-serif text-xl font-semibold tracking-tight text-highlighted"
+      class="mt-3 text-xl font-semibold tracking-tight text-highlighted"
     >
       {{ question.prompt }}
     </h3>
@@ -94,7 +94,7 @@ function optionClass(index: number) {
       <label
         v-for="(option, index) in question.options"
         :key="index"
-        class="flex cursor-pointer items-start gap-3 rounded-sm border px-3.5 py-3 transition-colors duration-200"
+        class="flex cursor-pointer items-start gap-3 rounded-xl border px-3.5 py-3 transition-colors duration-200"
         :class="optionClass(index)"
       >
         <input
@@ -126,11 +126,14 @@ function optionClass(index: number) {
 
     <div
       v-if="submitted"
-      class="mt-5 rounded-sm border px-4 py-3"
-      :class="isCorrect ? 'border-success/25 bg-success/5' : 'border-error/25 bg-error/5'"
+      class="mt-5 rounded-xl border px-4 py-3"
+      :class="isCorrect ? 'border-success/30 bg-success/10' : 'border-error/30 bg-error/10'"
       role="status"
     >
-      <p class="font-medium text-highlighted">
+      <p
+        class="font-medium"
+        :class="isCorrect ? 'text-success' : 'text-error'"
+      >
         {{ isCorrect ? '回答正确' : '回答不正确' }}
       </p>
       <p class="mt-1 text-sm leading-relaxed text-toned">

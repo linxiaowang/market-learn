@@ -12,11 +12,11 @@ const emit = defineEmits<{
 </script>
 
 <template>
-  <article class="rounded-sm border border-default bg-default p-5 md:p-6">
+  <article class="glass-card rounded-xl p-5 md:p-6">
     <p class="kicker">
       看图题
     </p>
-    <h3 class="mt-3 font-serif text-xl font-semibold tracking-tight text-highlighted">
+    <h3 class="mt-3 text-xl font-semibold tracking-tight text-highlighted">
       {{ question.prompt }}
     </h3>
 

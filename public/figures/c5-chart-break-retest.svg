@@ -1,22 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="有效突破、假突破和回踩三种情形对照">
-<rect width="800" height="420" fill="#F8FAFC"/>
-<rect x="10" y="10" width="780" height="400" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
-<text x="36" y="44" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#1E293B" text-anchor="start" font-weight="600" >同一个区域上的三种情形</text>
-<text x="36" y="66" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >先给眼前这一段命名：有效离开、假突破，还是突破后的回踩。</text>
-<rect x="40" y="80" width="230" height="300" rx="8" fill="#FFFFFF" stroke="#E2E8F0" fill-opacity="1" />
-<text x="155" y="106" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#1E293B" text-anchor="middle" font-weight="600" >有效突破</text>
-<rect x="56" y="210" width="198" height="36" rx="2" fill="#DBEAFE" fill-opacity="0.8" />
-<polyline points="60,250 100,220 130,240 170,180 210,170 250,150" fill="none" stroke="#1E293B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="155" y="360" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="400" >在外侧停留并继续走</text>
-<rect x="285" y="80" width="230" height="300" rx="8" fill="#FFFFFF" stroke="#E2E8F0" fill-opacity="1" />
-<text x="400" y="106" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#1E293B" text-anchor="middle" font-weight="600" >假突破</text>
-<rect x="301" y="210" width="198" height="36" rx="2" fill="#DBEAFE" fill-opacity="0.8" />
-<polyline points="305,250 345,220 385,200 415,175 435,230 495,250" fill="none" stroke="#1E293B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="400" y="360" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="400" >穿过后又回到内侧</text>
-<rect x="530" y="80" width="230" height="300" rx="8" fill="#FFFFFF" stroke="#E2E8F0" fill-opacity="1" />
-<text x="645" y="106" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#1E293B" text-anchor="middle" font-weight="600" >回踩检验</text>
-<rect x="546" y="210" width="198" height="36" rx="2" fill="#DBEAFE" fill-opacity="0.8" />
-<polyline points="550,250 600,180 640,170 680,205 720,200 750,150" fill="none" stroke="#1E293B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="645" y="360" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="400" >外侧站稳，回到边缘再检验</text>
+<rect width="800" height="420" fill="#0B0F17"/>
+<rect x="10" y="10" width="780" height="400" rx="10" fill="#141B29" stroke="#2A3548"/>
+<rect x="10" y="10" width="780" height="1" rx="0" fill="#38BDF8" fill-opacity="0.18"/>
+<text x="36" y="44" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#E5E7EB" text-anchor="start" font-weight="600" >同一个区域上的三种情形</text>
+<text x="36" y="66" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9CA3AF" text-anchor="start" font-weight="400" >先给眼前这一段命名：有效离开、假突破，还是突破后的回踩。</text>
+<rect x="40" y="80" width="230" height="300" rx="8" fill="#141B29" stroke="#2A3548" fill-opacity="1" />
+<text x="155" y="106" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#E5E7EB" text-anchor="middle" font-weight="600" >有效突破</text>
+<rect x="56" y="210" width="198" height="36" rx="2" fill="#102433" fill-opacity="0.8" />
+<polyline points="60,250 100,220 130,240 170,180 210,170 250,150" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="155" y="360" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#9CA3AF" text-anchor="middle" font-weight="400" >在外侧停留并继续走</text>
+<rect x="285" y="80" width="230" height="300" rx="8" fill="#141B29" stroke="#2A3548" fill-opacity="1" />
+<text x="400" y="106" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#E5E7EB" text-anchor="middle" font-weight="600" >假突破</text>
+<rect x="301" y="210" width="198" height="36" rx="2" fill="#102433" fill-opacity="0.8" />
+<polyline points="305,250 345,220 385,200 415,175 435,230 495,250" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="400" y="360" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#9CA3AF" text-anchor="middle" font-weight="400" >穿过后又回到内侧</text>
+<rect x="530" y="80" width="230" height="300" rx="8" fill="#141B29" stroke="#2A3548" fill-opacity="1" />
+<text x="645" y="106" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#E5E7EB" text-anchor="middle" font-weight="600" >回踩检验</text>
+<rect x="546" y="210" width="198" height="36" rx="2" fill="#102433" fill-opacity="0.8" />
+<polyline points="550,250 600,180 640,170 680,205 720,200 750,150" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="645" y="360" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#9CA3AF" text-anchor="middle" font-weight="400" >外侧站稳，回到边缘再检验</text>
 </svg>

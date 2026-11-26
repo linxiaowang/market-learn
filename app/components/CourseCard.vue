@@ -26,6 +26,16 @@ const href = computed(() => {
   return lessonPath(props.course.slug, section.id)
 })
 
+const badge = computed(() => {
+  if (done.value) {
+    return { label: '已完成', class: 'text-success bg-success/10' }
+  }
+  if (started.value) {
+    return { label: '进行中', class: 'text-primary bg-primary/10' }
+  }
+  return { label: '未开始', class: 'text-muted bg-muted' }
+})
+
 const action = computed(() => {
   if (done.value) {
     return '复习本课'
@@ -35,62 +45,54 @@ const action = computed(() => {
   }
   return '开始学习'
 })
-
-function pipClass(sectionId: string) {
-  const status = getSectionProgress(progress.value, props.course.slug, sectionId)?.status
-  if (status === 'completed') {
-    return 'bg-primary'
-  }
-  if (status === 'in_progress') {
-    return 'bg-secondary'
-  }
-  return 'bg-accented'
-}
 </script>
 
 <template>
-  <article class="group relative border-b border-default transition-colors duration-200 last:border-b-0 hover:bg-elevated/70">
+  <article>
     <NuxtLink
       :to="href"
-      class="grid items-center gap-4 px-1 py-6 outline-primary/25 focus-visible:outline-3 sm:grid-cols-[auto_minmax(0,1fr)_auto] sm:gap-8 sm:px-3 md:py-7"
+      class="group glass-card relative flex h-full flex-col rounded-xl p-5 outline-primary/30 transition duration-200 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-[0_0_0_1px_rgb(34_211_238_/_0.25),0_18px_40px_rgb(0_0_0_/_0.45)] focus-visible:outline-3"
     >
-      <span class="font-serif font-num text-4xl leading-none text-primary/80 sm:w-16 sm:text-5xl">
-        {{ String(course.order).padStart(2, '0') }}
-      </span>
-
-      <div class="min-w-0">
-        <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-          <h3 class="font-serif text-2xl font-semibold tracking-tight text-highlighted">
-            {{ course.title }}
-          </h3>
-          <span class="text-sm text-muted">
-            <span class="font-num">{{ completed }}</span>/<span class="font-num">{{ total }}</span> 节
-          </span>
+      <div class="flex items-start justify-between gap-3">
+        <div class="flex size-12 items-center justify-center rounded-xl border border-default bg-muted/60 shadow-[inset_0_1px_0_rgb(255_255_255_/_0.08)]">
+          <CourseIcon
+            :slug="course.slug"
+            class="size-7"
+          />
         </div>
-        <p class="mt-2 max-w-[46rem] text-sm leading-relaxed text-toned md:text-[0.95rem]">
-          {{ course.summary }}
-        </p>
+        <span
+          class="rounded-full px-2 py-0.5 text-[11px] font-medium"
+          :class="badge.class"
+        >
+          {{ badge.label }}
+        </span>
+      </div>
+
+      <p class="mt-5 font-num text-xs tracking-[0.16em] text-muted">
+        {{ String(course.order).padStart(2, '0') }}
+      </p>
+      <h3 class="mt-1 text-lg font-semibold tracking-tight text-highlighted">
+        {{ course.title }}
+      </h3>
+      <p class="mt-2 line-clamp-3 flex-1 text-sm leading-relaxed text-toned">
+        {{ course.summary }}
+      </p>
+
+      <div class="mt-5">
+        <div class="mb-2 flex items-center justify-between text-xs text-muted">
+          <span>{{ action }}</span>
+          <span class="font-num">{{ completed }}/{{ total }}</span>
+        </div>
         <div
-          class="mt-4 flex gap-1.5"
+          class="h-1 overflow-hidden rounded-full bg-accented"
           :aria-label="`${course.title}进度 ${percent}%`"
         >
-          <span
-            v-for="section in SECTIONS"
-            :key="section.id"
-            class="h-1.5 flex-1 rounded-full"
-            :class="pipClass(section.id)"
+          <div
+            class="h-full rounded-full bg-primary transition-[width] duration-300"
+            :style="{ width: `${percent}%` }"
           />
         </div>
       </div>
-
-      <span class="inline-flex items-center gap-1 text-sm font-medium text-primary transition-transform duration-200 group-hover:translate-x-0.5">
-        {{ action }}
-        <UIcon
-          name="i-lucide-arrow-right"
-          class="size-4"
-          aria-hidden="true"
-        />
-      </span>
     </NuxtLink>
   </article>
 </template>

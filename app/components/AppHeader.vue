@@ -17,11 +17,11 @@ async function onLogout() {
 </script>
 
 <template>
-  <UHeader class="masthead-rule border-default bg-default/90 backdrop-blur-sm">
+  <UHeader class="border-default bg-default/80 backdrop-blur-md">
     <template #left>
       <NuxtLink
         to="/"
-        class="rounded-sm outline-primary/25 focus-visible:outline-3"
+        class="rounded-lg outline-primary/25 focus-visible:outline-3"
       >
         <AppLogo />
       </NuxtLink>

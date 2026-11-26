@@ -1,24 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" role="img" aria-label="价格下跌 10% 时，无杠杆现货与 10 倍杠杆相对保证金的结果对照">
-<rect width="800" height="460" fill="#F8FAFC"/>
-<rect x="10" y="10" width="780" height="440" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
-<text x="36" y="44" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#1E293B" text-anchor="start" font-weight="600" >同一段 10% 的不利波动</text>
-<text x="36" y="68" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >讨论盈亏时，一定要说清分母是价格、是这笔保证金，还是整个账户。</text>
-<rect x="60" y="100" width="330" height="320" rx="8" fill="#FFFFFF" stroke="#E2E8F0" fill-opacity="1" />
-<text x="80" y="140" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#1E293B" text-anchor="start" font-weight="700" >无杠杆现货</text>
-<text x="80" y="170" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >投入 10,000，价格跌 10%</text>
-<rect x="80" y="200" width="290" height="28" rx="4" fill="#DBEAFE" fill-opacity="1" />
-<rect x="80" y="200" width="29" height="28" rx="4" fill="#DC2626" fill-opacity="1" />
-<text x="80" y="250" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#1E293B" text-anchor="start" font-weight="600" >亏损约 1,000</text>
-<text x="80" y="278" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >相对本金 ≈ 10%</text>
-<text x="80" y="314" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >没有强平机制</text>
-<text x="80" y="338" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >（除非同时在借贷）</text>
-<rect x="410" y="100" width="330" height="320" rx="8" fill="#FFFFFF" stroke="#E2E8F0" fill-opacity="1" />
-<text x="430" y="140" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#1E293B" text-anchor="start" font-weight="700" >10 倍杠杆合约</text>
-<text x="430" y="170" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >保证金 1,000，名义 10,000</text>
-<rect x="430" y="200" width="290" height="28" rx="4" fill="#DC2626" fill-opacity="1" />
-<text x="430" y="250" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#DC2626" text-anchor="start" font-weight="600" >亏损约 1,000</text>
-<text x="430" y="278" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >相对保证金 ≈ 100%</text>
-<text x="430" y="314" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#C2410C" text-anchor="start" font-weight="600" >很可能已经接近或触发强平</text>
-<text x="430" y="350" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="400" >还没计入费用和维持保证金。</text>
+<rect width="800" height="460" fill="#0B0F17"/>
+<rect x="10" y="10" width="780" height="440" rx="10" fill="#141B29" stroke="#2A3548"/>
+<rect x="10" y="10" width="780" height="1" rx="0" fill="#38BDF8" fill-opacity="0.18"/>
+<text x="36" y="44" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#E5E7EB" text-anchor="start" font-weight="600" >同一段 10% 的不利波动</text>
+<text x="36" y="68" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9CA3AF" text-anchor="start" font-weight="400" >讨论盈亏时，一定要说清分母是价格、是这笔保证金，还是整个账户。</text>
+<rect x="60" y="100" width="330" height="320" rx="8" fill="#141B29" stroke="#2A3548" fill-opacity="1" />
+<text x="80" y="140" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#E5E7EB" text-anchor="start" font-weight="700" >无杠杆现货</text>
+<text x="80" y="170" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9CA3AF" text-anchor="start" font-weight="400" >投入 10,000，价格跌 10%</text>
+<rect x="80" y="200" width="290" height="28" rx="4" fill="#102433" fill-opacity="1" />
+<rect x="80" y="200" width="29" height="28" rx="4" fill="#F43F5E" fill-opacity="1" />
+<text x="80" y="250" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#E5E7EB" text-anchor="start" font-weight="600" >亏损约 1,000</text>
+<text x="80" y="278" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9CA3AF" text-anchor="start" font-weight="400" >相对本金 ≈ 10%</text>
+<text x="80" y="314" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9CA3AF" text-anchor="start" font-weight="400" >没有强平机制</text>
+<text x="80" y="338" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9CA3AF" text-anchor="start" font-weight="400" >（除非同时在借贷）</text>
+<rect x="410" y="100" width="330" height="320" rx="8" fill="#141B29" stroke="#2A3548" fill-opacity="1" />
+<text x="430" y="140" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#E5E7EB" text-anchor="start" font-weight="700" >10 倍杠杆合约</text>
+<text x="430" y="170" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9CA3AF" text-anchor="start" font-weight="400" >保证金 1,000，名义 10,000</text>
+<rect x="430" y="200" width="290" height="28" rx="4" fill="#F43F5E" fill-opacity="1" />
+<text x="430" y="250" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#F43F5E" text-anchor="start" font-weight="600" >亏损约 1,000</text>
+<text x="430" y="278" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9CA3AF" text-anchor="start" font-weight="400" >相对保证金 ≈ 100%</text>
+<text x="430" y="314" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#F59E0B" text-anchor="start" font-weight="600" >很可能已经接近或触发强平</text>
+<text x="430" y="350" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#9CA3AF" text-anchor="start" font-weight="400" >还没计入费用和维持保证金。</text>
 </svg>

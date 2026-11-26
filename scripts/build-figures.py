@@ -7,22 +7,22 @@ from pathlib import Path
 
 OUT = Path(__file__).resolve().parents[1] / "public" / "figures"
 
-INK = "#1E293B"
-MUTED = "#475569"
-LINE = "#E2E8F0"
-GRID = "#F1F5F9"
-BG = "#F8FAFC"
-CARD = "#FFFFFF"
-BLUE = "#2563EB"
-BLUE_SOFT = "#DBEAFE"
-RED = "#DC2626"
-RED_SOFT = "#FEE2E2"
-GREEN = "#059669"
-GREEN_SOFT = "#D1FAE5"
-AMBER = "#C2410C"
-AMBER_SOFT = "#FFEDD5"
-SLATE = "#64748B"
-FONT = "system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+INK = "#E5E7EB"
+MUTED = "#9CA3AF"
+LINE = "#2A3548"
+GRID = "#1A2333"
+BG = "#0B0F17"
+CARD = "#141B29"
+BLUE = "#38BDF8"
+BLUE_SOFT = "#102433"
+RED = "#F43F5E"
+RED_SOFT = "#3A121C"
+GREEN = "#10B981"
+GREEN_SOFT = "#0C2A22"
+AMBER = "#F59E0B"
+AMBER_SOFT = "#2A1F0A"
+SLATE = "#94A3B8"
+FONT = "Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif"
 
 
 def esc(s: str) -> str:
@@ -48,8 +48,9 @@ def wrap(name: str, w: int, h: int, title: str, inner: str) -> None:
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" '
         f'role="img" aria-label="{esc(title)}">\n'
         f'<rect width="{w}" height="{h}" fill="{BG}"/>\n'
-        f'<rect x="10" y="10" width="{w - 20}" height="{h - 20}" rx="12" '
+        f'<rect x="10" y="10" width="{w - 20}" height="{h - 20}" rx="10" '
         f'fill="{CARD}" stroke="{LINE}"/>\n'
+        f'<rect x="10" y="10" width="{w - 20}" height="1" rx="0" fill="#38BDF8" fill-opacity="0.18"/>\n'
         f"{inner}\n</svg>\n"
     )
     OUT.mkdir(parents=True, exist_ok=True)
@@ -93,7 +94,7 @@ def ymap(price, pmin, pmax, top, bot):
 
 def candle(cx, width, o, h, l, c, pmin, pmax, top, bot):
     up = c >= o
-    color = RED if up else GREEN
+    color = GREEN if up else RED
     y_h = ymap(h, pmin, pmax, top, bot)
     y_l = ymap(l, pmin, pmax, top, bot)
     y_o = ymap(o, pmin, pmax, top, bot)
@@ -131,8 +132,8 @@ def book_panel(x, y, w, h, title, asks, bids, last=None, note=None, eat=None):
         yy = ay + i * row_h
         bw = bar_max * qty / max_qty
         bx = x + w - 16 - bw
-        parts.append(rect(bx, yy, bw, 16, GREEN_SOFT, rx=2))
-        parts.append(text(x + 16, yy + 13, f"{price:.2f}", 12, GREEN, weight="600"))
+        parts.append(rect(bx, yy, bw, 16, RED_SOFT, rx=2))
+        parts.append(text(x + 16, yy + 13, f"{price:.2f}", 12, RED, weight="600"))
         parts.append(text(x + w - 16, yy + 13, f"{qty} 手", 11, MUTED, "end"))
     # spread gap
     parts.append(text(x + w / 2, mid_y + 4, "价差", 11, MUTED, "middle"))
@@ -142,12 +143,12 @@ def book_panel(x, y, w, h, title, asks, bids, last=None, note=None, eat=None):
     for i, (price, qty) in enumerate(bids):
         yy = by + i * row_h
         bw = bar_max * qty / max_qty
-        parts.append(rect(x + 16, yy, bw, 16, RED_SOFT, rx=2))
-        parts.append(text(x + 16, yy + 13, f"{price:.2f}", 12, RED, weight="600"))
+        parts.append(rect(x + 16, yy, bw, 16, GREEN_SOFT, rx=2))
+        parts.append(text(x + 16, yy + 13, f"{price:.2f}", 12, GREEN, weight="600"))
         parts.append(text(x + w - 16, yy + 13, f"{qty} 手", 11, MUTED, "end"))
     # side labels
-    parts.append(text(x + w - 16, y + 24, "卖盘", 11, GREEN, "end", "600"))
-    parts.append(text(x + 16, y + h - 14, "买盘", 11, RED, weight="600"))
+    parts.append(text(x + w - 16, y + 24, "卖盘", 11, RED, "end", "600"))
+    parts.append(text(x + 16, y + h - 14, "买盘", 11, GREEN, weight="600"))
     if note:
         parts.append(text(x + w / 2, y + h - 14, note, 11, BLUE, "middle", "600"))
     if eat:
@@ -367,7 +368,7 @@ def fig_c3_ohlc():
     )
     inner = [
         text(36, 44, "一根 K 线的开、高、低、收", 16, INK, weight="600"),
-        text(36, 66, "本站示意图按华语市场常见习惯：阳线为红，阴线为绿。读的是开收关系，不是配色本身。", 12, MUTED),
+        text(36, 66, "本站统一用绿涨红跌（国际/加密/美股习惯）。不同软件可自定义，读的是开收关系，不是配色本身。", 12, MUTED),
         big_candle(200, 100, 120, 96, 114, pmin, pmax, top, bot),
         big_candle(520, 114, 118, 90, 94, pmin, pmax, top, bot),
         text(200, 400, "阳线：收盘高于开盘", 14, RED, "middle", "600"),
@@ -392,7 +393,7 @@ def fig_c3_ohlc():
         text(36, 440, "实体是开盘到收盘；影线是曾到达、但未被收盘停留的高低点。", 12, MUTED),
     ]
     wrap("c3-concepts-ohlc.svg", 800, 470,
-         "阳线和阴线的开高低收解剖图，本站采用红涨绿跌", "\n".join(inner))
+         "阳线和阴线的开高低收解剖图，本站采用绿涨红跌", "\n".join(inner))
 
 
 def fig_c3_timeframes():

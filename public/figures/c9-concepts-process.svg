@@ -1,19 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="四类结果对照：按计划盈亏与违规盈亏">
-<rect width="800" height="420" fill="#F8FAFC"/>
-<rect x="10" y="10" width="780" height="400" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
-<text x="36" y="44" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#1E293B" text-anchor="start" font-weight="600" >先看过程，再看盈亏</text>
-<text x="36" y="66" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >真正要强化的是按计划的执行。违规却赚钱的交易，不是榜样。</text>
-<rect x="40" y="100" width="350" height="130" rx="8" fill="#DBEAFE" fill-opacity="1" />
-<text x="64" y="148" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#2563EB" text-anchor="start" font-weight="700" >按计划 · 盈利</text>
-<text x="64" y="184" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#1E293B" text-anchor="start" font-weight="400" >强化执行</text>
-<rect x="410" y="100" width="350" height="130" rx="8" fill="#F1F5F9" fill-opacity="1" />
-<text x="434" y="148" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#1E293B" text-anchor="start" font-weight="700" >按计划 · 亏损</text>
-<text x="434" y="184" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#1E293B" text-anchor="start" font-weight="400" >检查计划是否值得继续</text>
-<rect x="40" y="250" width="350" height="130" rx="8" fill="#FFEDD5" fill-opacity="1" />
-<text x="64" y="298" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#C2410C" text-anchor="start" font-weight="700" >违规 · 盈利</text>
-<text x="64" y="334" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#1E293B" text-anchor="start" font-weight="400" >警惕：不可重复的好运</text>
-<rect x="410" y="250" width="350" height="130" rx="8" fill="#FEE2E2" fill-opacity="1" />
-<text x="434" y="298" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#DC2626" text-anchor="start" font-weight="700" >违规 · 亏损</text>
-<text x="434" y="334" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#1E293B" text-anchor="start" font-weight="400" >执行出了问题，先修过程</text>
+<rect width="800" height="420" fill="#0B0F17"/>
+<rect x="10" y="10" width="780" height="400" rx="10" fill="#141B29" stroke="#2A3548"/>
+<rect x="10" y="10" width="780" height="1" rx="0" fill="#38BDF8" fill-opacity="0.18"/>
+<text x="36" y="44" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#E5E7EB" text-anchor="start" font-weight="600" >先看过程，再看盈亏</text>
+<text x="36" y="66" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9CA3AF" text-anchor="start" font-weight="400" >真正要强化的是按计划的执行。违规却赚钱的交易，不是榜样。</text>
+<rect x="40" y="100" width="350" height="130" rx="8" fill="#102433" fill-opacity="1" />
+<text x="64" y="148" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#38BDF8" text-anchor="start" font-weight="700" >按计划 · 盈利</text>
+<text x="64" y="184" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#E5E7EB" text-anchor="start" font-weight="400" >强化执行</text>
+<rect x="410" y="100" width="350" height="130" rx="8" fill="#1A2333" fill-opacity="1" />
+<text x="434" y="148" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#E5E7EB" text-anchor="start" font-weight="700" >按计划 · 亏损</text>
+<text x="434" y="184" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#E5E7EB" text-anchor="start" font-weight="400" >检查计划是否值得继续</text>
+<rect x="40" y="250" width="350" height="130" rx="8" fill="#2A1F0A" fill-opacity="1" />
+<text x="64" y="298" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#F59E0B" text-anchor="start" font-weight="700" >违规 · 盈利</text>
+<text x="64" y="334" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#E5E7EB" text-anchor="start" font-weight="400" >警惕：不可重复的好运</text>
+<rect x="410" y="250" width="350" height="130" rx="8" fill="#3A121C" fill-opacity="1" />
+<text x="434" y="298" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#F43F5E" text-anchor="start" font-weight="700" >违规 · 亏损</text>
+<text x="434" y="334" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#E5E7EB" text-anchor="start" font-weight="400" >执行出了问题，先修过程</text>
 </svg>

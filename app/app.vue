@@ -20,15 +20,13 @@ useSeoMeta({
   <UApp>
     <AppHeader />
 
-    <UMain class="bg-muted">
+    <UMain class="page-shell">
       <NuxtPage />
     </UMain>
 
-    <footer class="border-t border-default bg-default">
-      <UContainer class="flex flex-col gap-1 py-8 sm:flex-row sm:items-baseline sm:justify-between">
-        <p class="font-serif text-lg text-highlighted">
-          市场学
-        </p>
+    <footer class="border-t border-default bg-default/80">
+      <UContainer class="flex flex-col gap-2 py-8 sm:flex-row sm:items-center sm:justify-between">
+        <AppLogo />
         <p class="text-sm text-muted">
           个人学习站 · 强调不确定与风险 · 不保证收益
         </p>

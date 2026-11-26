@@ -1,27 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="下跌趋势中出现锤头后价格继续创新低">
-<rect width="800" height="440" fill="#F8FAFC"/>
-<rect x="10" y="10" width="780" height="420" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
-<text x="36" y="44" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#1E293B" text-anchor="start" font-weight="600" >下跌途中的锤头，不是买入按钮</text>
-<text x="36" y="66" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >长下影只说明这里曾有一次下探后的回拉，不等于趋势已经结束。</text>
-<line x1="80" y1="109.23076923076923" x2="80" y2="157.30769230769232" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
-<rect x="69.0" y="128.46153846153845" width="22" height="19.230769230769226" rx="1" fill="#059669" fill-opacity="1" />
-<line x1="160" y1="138.0769230769231" x2="160" y2="186.15384615384616" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
-<rect x="149.0" y="147.69230769230768" width="22" height="28.846153846153868" rx="1" fill="#059669" fill-opacity="1" />
-<line x1="240" y1="166.92307692307693" x2="240" y2="215.0" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
-<rect x="229.0" y="176.53846153846155" width="22" height="28.84615384615384" rx="1" fill="#059669" fill-opacity="1" />
-<line x1="320" y1="195.76923076923077" x2="320" y2="234.23076923076923" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
-<rect x="309.0" y="205.3846153846154" width="22" height="19.230769230769226" rx="1" fill="#059669" fill-opacity="1" />
-<line x1="400" y1="234.23076923076923" x2="400" y2="311.15384615384613" stroke="#DC2626" stroke-width="1.6" stroke-linecap="round"/>
-<rect x="389.0" y="239.03846153846155" width="22" height="4.807692307692321" rx="1" fill="#DC2626" fill-opacity="1" />
-<line x1="480" y1="224.6153846153846" x2="480" y2="263.0769230769231" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
-<rect x="469.0" y="234.23076923076923" width="22" height="19.230769230769226" rx="1" fill="#059669" fill-opacity="1" />
-<line x1="560" y1="243.84615384615387" x2="560" y2="291.9230769230769" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
-<rect x="549.0" y="253.46153846153845" width="22" height="28.846153846153868" rx="1" fill="#059669" fill-opacity="1" />
-<line x1="640" y1="272.6923076923077" x2="640" y2="320.7692307692308" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
-<rect x="629.0" y="282.3076923076923" width="22" height="28.84615384615381" rx="1" fill="#059669" fill-opacity="1" />
-<rect x="360" y="70" width="80" height="22" rx="4" fill="#FFEDD5" fill-opacity="1" />
-<text x="400" y="86" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#C2410C" text-anchor="middle" font-weight="600" >锤头</text>
-<text x="400" y="365" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="400" >出现在下跌中</text>
-<text x="400" y="410" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="middle" font-weight="400" >随后继续创新低。单根形态不能单独作为买入信号。</text>
+<rect width="800" height="440" fill="#0B0F17"/>
+<rect x="10" y="10" width="780" height="420" rx="10" fill="#141B29" stroke="#2A3548"/>
+<rect x="10" y="10" width="780" height="1" rx="0" fill="#38BDF8" fill-opacity="0.18"/>
+<text x="36" y="44" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#E5E7EB" text-anchor="start" font-weight="600" >下跌途中的锤头，不是买入按钮</text>
+<text x="36" y="66" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9CA3AF" text-anchor="start" font-weight="400" >长下影只说明这里曾有一次下探后的回拉，不等于趋势已经结束。</text>
+<line x1="80" y1="109.23076923076923" x2="80" y2="157.30769230769232" stroke="#F43F5E" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="69.0" y="128.46153846153845" width="22" height="19.230769230769226" rx="1" fill="#F43F5E" fill-opacity="1" />
+<line x1="160" y1="138.0769230769231" x2="160" y2="186.15384615384616" stroke="#F43F5E" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="149.0" y="147.69230769230768" width="22" height="28.846153846153868" rx="1" fill="#F43F5E" fill-opacity="1" />
+<line x1="240" y1="166.92307692307693" x2="240" y2="215.0" stroke="#F43F5E" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="229.0" y="176.53846153846155" width="22" height="28.84615384615384" rx="1" fill="#F43F5E" fill-opacity="1" />
+<line x1="320" y1="195.76923076923077" x2="320" y2="234.23076923076923" stroke="#F43F5E" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="309.0" y="205.3846153846154" width="22" height="19.230769230769226" rx="1" fill="#F43F5E" fill-opacity="1" />
+<line x1="400" y1="234.23076923076923" x2="400" y2="311.15384615384613" stroke="#10B981" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="389.0" y="239.03846153846155" width="22" height="4.807692307692321" rx="1" fill="#10B981" fill-opacity="1" />
+<line x1="480" y1="224.6153846153846" x2="480" y2="263.0769230769231" stroke="#F43F5E" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="469.0" y="234.23076923076923" width="22" height="19.230769230769226" rx="1" fill="#F43F5E" fill-opacity="1" />
+<line x1="560" y1="243.84615384615387" x2="560" y2="291.9230769230769" stroke="#F43F5E" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="549.0" y="253.46153846153845" width="22" height="28.846153846153868" rx="1" fill="#F43F5E" fill-opacity="1" />
+<line x1="640" y1="272.6923076923077" x2="640" y2="320.7692307692308" stroke="#F43F5E" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="629.0" y="282.3076923076923" width="22" height="28.84615384615381" rx="1" fill="#F43F5E" fill-opacity="1" />
+<rect x="360" y="70" width="80" height="22" rx="4" fill="#2A1F0A" fill-opacity="1" />
+<text x="400" y="86" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#F59E0B" text-anchor="middle" font-weight="600" >锤头</text>
+<text x="400" y="365" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#9CA3AF" text-anchor="middle" font-weight="400" >出现在下跌中</text>
+<text x="400" y="410" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9CA3AF" text-anchor="middle" font-weight="400" >随后继续创新低。单根形态不能单独作为买入信号。</text>
 </svg>

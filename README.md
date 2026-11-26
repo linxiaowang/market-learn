@@ -2,7 +2,7 @@
 
 给自己用的交易基础学习站。按九课顺序学，每课固定路径：要掌握什么 → 概念 → 图上验证 → 常见误判 → 练习。
 
-界面是暖纸色的金融研报风。正文、教学配图和练习题已经写全。部署到自己的服务器放在后面，这一步先保证本地能跑。
+界面是深色金融终端与现代学习产品的结合：炭黑画布、定制图标、绿涨红跌的教学配图。正文、配图和练习题已经写全。部署到自己的服务器放在后面，这一步先保证本地能跑。
 
 ## 本地启动
 
@@ -49,7 +49,7 @@ npm run preview
 
 - Nuxt 4（Vue + Nitro 全栈）+ TypeScript + Nuxt UI + Tailwind CSS 4
 - SQLite（`better-sqlite3`），数据在 `.data/`，已加入 `.gitignore`
-- 界面按 ui-ux-pro-max 调整后的暖纸研报风实现（见 `design-system/market-learn/MASTER.md`）
+- 界面为深色金融终端 + 学习产品风格（见 `design-system/market-learn/MASTER.md`），配图统一绿涨红跌
 - 教学配图在 `public/figures/`，课纲正文在 `shared/lessons/`
 
 ## 说明

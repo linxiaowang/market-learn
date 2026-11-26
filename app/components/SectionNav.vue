@@ -30,16 +30,26 @@ function statusLabel(sectionId: SectionId) {
 
 <template>
   <nav
-    class="rounded-sm border border-default bg-default p-5"
+    class="glass-card rounded-xl p-5"
     aria-label="本课章节"
   >
-    <p class="kicker">
-      第 {{ course.order }} / 9 课
-    </p>
-    <h2 class="mt-2 font-serif text-xl font-semibold tracking-tight text-highlighted">
-      {{ course.title }}
-    </h2>
-    <p class="mt-3 font-num text-sm text-muted">
+    <div class="flex items-start gap-3">
+      <div class="flex size-11 shrink-0 items-center justify-center rounded-xl border border-default bg-muted/60 shadow-[inset_0_1px_0_rgb(255_255_255_/_0.08)]">
+        <CourseIcon
+          :slug="course.slug"
+          class="size-6"
+        />
+      </div>
+      <div class="min-w-0">
+        <p class="kicker">
+          第 {{ course.order }} / 9 课
+        </p>
+        <h2 class="mt-1 text-lg font-semibold tracking-tight text-highlighted">
+          {{ course.title }}
+        </h2>
+      </div>
+    </div>
+    <p class="mt-4 font-num text-sm text-muted">
       {{ completed }}/{{ SECTIONS.length }} 节完成
     </p>
     <div
@@ -60,22 +70,34 @@ function statusLabel(sectionId: SectionId) {
 
     <ol class="mt-6 space-y-1">
       <li
-        v-for="(section, index) in SECTIONS"
+        v-for="section in SECTIONS"
         :key="section.id"
       >
         <NuxtLink
           :to="lessonPath(course.slug, section.id)"
-          class="flex items-start justify-between gap-3 rounded-sm px-3 py-2.5 text-sm transition-colors duration-200 hover:bg-muted"
+          class="relative flex items-center justify-between gap-3 rounded-lg px-3 py-2.5 text-sm transition-colors duration-200 hover:bg-elevated"
           :class="section.id === current
-            ? 'bg-muted font-medium text-highlighted ring-1 ring-primary/15'
+            ? 'bg-elevated font-medium text-highlighted'
             : 'text-toned'"
           :aria-current="section.id === current ? 'page' : undefined"
         >
-          <span class="flex items-baseline gap-2">
-            <span class="font-num text-xs text-muted">{{ String(index + 1).padStart(2, '0') }}</span>
+          <span
+            v-if="section.id === current"
+            class="absolute inset-y-1.5 left-0 w-0.5 rounded-full bg-primary"
+            aria-hidden="true"
+          />
+          <span class="flex items-center gap-2.5">
+            <SectionIcon :section="section.id" />
             {{ section.title }}
           </span>
-          <span class="shrink-0 text-xs text-muted">
+          <span
+            class="shrink-0 text-xs"
+            :class="{
+              'text-success': statusOf(section.id) === 'completed',
+              'text-primary': statusOf(section.id) === 'in_progress',
+              'text-muted': statusOf(section.id) === 'unstarted'
+            }"
+          >
             {{ statusLabel(section.id) }}
           </span>
         </NuxtLink>

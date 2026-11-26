@@ -1,42 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="订单簿的基本结构：卖盘、买盘、价差和最新价">
-<rect width="800" height="500" fill="#F8FAFC"/>
-<rect x="10" y="10" width="780" height="480" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
-<text x="36" y="46" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#1E293B" text-anchor="start" font-weight="600" >订单簿</text>
-<text x="36" y="68" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >未成交的买卖意愿按价格排队。成交发生后，才会留下最新价。</text>
-<rect x="80" y="90" width="420" height="360" rx="8" fill="#FFFFFF" stroke="#E2E8F0" fill-opacity="1" />
-<text x="94" y="114" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#1E293B" text-anchor="start" font-weight="600" ></text>
-<rect x="366.4" y="195.0" width="117.60000000000001" height="16" rx="2" fill="#D1FAE5" fill-opacity="1" />
-<text x="96" y="208.0" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#059669" text-anchor="start" font-weight="600" >100.40</text>
-<text x="484" y="208.0" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#475569" text-anchor="end" font-weight="400" >6 手</text>
-<rect x="386.0" y="217.0" width="98.0" height="16" rx="2" fill="#D1FAE5" fill-opacity="1" />
-<text x="96" y="230.0" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#059669" text-anchor="start" font-weight="600" >100.30</text>
-<text x="484" y="230.0" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#475569" text-anchor="end" font-weight="400" >5 手</text>
-<rect x="327.2" y="239.0" width="156.8" height="16" rx="2" fill="#D1FAE5" fill-opacity="1" />
-<text x="96" y="252.0" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#059669" text-anchor="start" font-weight="600" >100.20</text>
-<text x="484" y="252.0" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#475569" text-anchor="end" font-weight="400" >8 手</text>
-<text x="290.0" y="275.0" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="400" >价差</text>
-<text x="290.0" y="259.0" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#1E293B" text-anchor="middle" font-weight="600" >最新价 100.10</text>
-<rect x="96" y="285.0" width="137.2" height="16" rx="2" fill="#FEE2E2" fill-opacity="1" />
-<text x="96" y="298.0" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#DC2626" text-anchor="start" font-weight="600" >100.00</text>
-<text x="484" y="298.0" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#475569" text-anchor="end" font-weight="400" >7 手</text>
-<rect x="96" y="307.0" width="176.4" height="16" rx="2" fill="#FEE2E2" fill-opacity="1" />
-<text x="96" y="320.0" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#DC2626" text-anchor="start" font-weight="600" >99.90</text>
-<text x="484" y="320.0" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#475569" text-anchor="end" font-weight="400" >9 手</text>
-<rect x="96" y="329.0" width="117.60000000000001" height="16" rx="2" fill="#FEE2E2" fill-opacity="1" />
-<text x="96" y="342.0" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#DC2626" text-anchor="start" font-weight="600" >99.80</text>
-<text x="484" y="342.0" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#475569" text-anchor="end" font-weight="400" >6 手</text>
-<text x="484" y="114" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#059669" text-anchor="end" font-weight="600" >卖盘</text>
-<text x="96" y="436" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#DC2626" text-anchor="start" font-weight="600" >买盘</text>
-<rect x="530" y="140" width="230" height="86" rx="8" fill="#DBEAFE" fill-opacity="1" />
-<text x="545" y="168" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#1E293B" text-anchor="start" font-weight="600" >卖一  100.20</text>
-<text x="545" y="190" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="400" >当前最低的卖出报价</text>
-<rect x="530" y="240" width="230" height="70" rx="8" fill="#F1F5F9" fill-opacity="1" />
-<text x="545" y="268" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#1E293B" text-anchor="start" font-weight="600" >价差  0.20</text>
-<text x="545" y="290" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="400" >卖一 − 买一</text>
-<rect x="530" y="330" width="230" height="86" rx="8" fill="#FEE2E2" fill-opacity="1" />
-<text x="545" y="358" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#1E293B" text-anchor="start" font-weight="600" >买一  100.00</text>
-<text x="545" y="380" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="400" >当前最高的买入报价</text>
-<text x="530" y="440" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="400" >最新价只记录上一笔成交，</text>
-<text x="530" y="458" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="400" >不等于下一笔的成交价。</text>
+<rect width="800" height="500" fill="#0B0F17"/>
+<rect x="10" y="10" width="780" height="480" rx="10" fill="#141B29" stroke="#2A3548"/>
+<rect x="10" y="10" width="780" height="1" rx="0" fill="#38BDF8" fill-opacity="0.18"/>
+<text x="36" y="46" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#E5E7EB" text-anchor="start" font-weight="600" >订单簿</text>
+<text x="36" y="68" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9CA3AF" text-anchor="start" font-weight="400" >未成交的买卖意愿按价格排队。成交发生后，才会留下最新价。</text>
+<rect x="80" y="90" width="420" height="360" rx="8" fill="#141B29" stroke="#2A3548" fill-opacity="1" />
+<text x="94" y="114" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#E5E7EB" text-anchor="start" font-weight="600" ></text>
+<rect x="366.4" y="195.0" width="117.60000000000001" height="16" rx="2" fill="#3A121C" fill-opacity="1" />
+<text x="96" y="208.0" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#F43F5E" text-anchor="start" font-weight="600" >100.40</text>
+<text x="484" y="208.0" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#9CA3AF" text-anchor="end" font-weight="400" >6 手</text>
+<rect x="386.0" y="217.0" width="98.0" height="16" rx="2" fill="#3A121C" fill-opacity="1" />
+<text x="96" y="230.0" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#F43F5E" text-anchor="start" font-weight="600" >100.30</text>
+<text x="484" y="230.0" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#9CA3AF" text-anchor="end" font-weight="400" >5 手</text>
+<rect x="327.2" y="239.0" width="156.8" height="16" rx="2" fill="#3A121C" fill-opacity="1" />
+<text x="96" y="252.0" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#F43F5E" text-anchor="start" font-weight="600" >100.20</text>
+<text x="484" y="252.0" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#9CA3AF" text-anchor="end" font-weight="400" >8 手</text>
+<text x="290.0" y="275.0" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#9CA3AF" text-anchor="middle" font-weight="400" >价差</text>
+<text x="290.0" y="259.0" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#E5E7EB" text-anchor="middle" font-weight="600" >最新价 100.10</text>
+<rect x="96" y="285.0" width="137.2" height="16" rx="2" fill="#0C2A22" fill-opacity="1" />
+<text x="96" y="298.0" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#10B981" text-anchor="start" font-weight="600" >100.00</text>
+<text x="484" y="298.0" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#9CA3AF" text-anchor="end" font-weight="400" >7 手</text>
+<rect x="96" y="307.0" width="176.4" height="16" rx="2" fill="#0C2A22" fill-opacity="1" />
+<text x="96" y="320.0" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#10B981" text-anchor="start" font-weight="600" >99.90</text>
+<text x="484" y="320.0" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#9CA3AF" text-anchor="end" font-weight="400" >9 手</text>
+<rect x="96" y="329.0" width="117.60000000000001" height="16" rx="2" fill="#0C2A22" fill-opacity="1" />
+<text x="96" y="342.0" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#10B981" text-anchor="start" font-weight="600" >99.80</text>
+<text x="484" y="342.0" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#9CA3AF" text-anchor="end" font-weight="400" >6 手</text>
+<text x="484" y="114" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#F43F5E" text-anchor="end" font-weight="600" >卖盘</text>
+<text x="96" y="436" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#10B981" text-anchor="start" font-weight="600" >买盘</text>
+<rect x="530" y="140" width="230" height="86" rx="8" fill="#102433" fill-opacity="1" />
+<text x="545" y="168" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#E5E7EB" text-anchor="start" font-weight="600" >卖一  100.20</text>
+<text x="545" y="190" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#9CA3AF" text-anchor="start" font-weight="400" >当前最低的卖出报价</text>
+<rect x="530" y="240" width="230" height="70" rx="8" fill="#1A2333" fill-opacity="1" />
+<text x="545" y="268" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#E5E7EB" text-anchor="start" font-weight="600" >价差  0.20</text>
+<text x="545" y="290" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#9CA3AF" text-anchor="start" font-weight="400" >卖一 − 买一</text>
+<rect x="530" y="330" width="230" height="86" rx="8" fill="#3A121C" fill-opacity="1" />
+<text x="545" y="358" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#E5E7EB" text-anchor="start" font-weight="600" >买一  100.00</text>
+<text x="545" y="380" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#9CA3AF" text-anchor="start" font-weight="400" >当前最高的买入报价</text>
+<text x="530" y="440" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#9CA3AF" text-anchor="start" font-weight="400" >最新价只记录上一笔成交，</text>
+<text x="530" y="458" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#9CA3AF" text-anchor="start" font-weight="400" >不等于下一笔的成交价。</text>
 </svg>

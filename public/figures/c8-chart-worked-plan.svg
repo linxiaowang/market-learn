@@ -1,33 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-label="完整计划数字：账户、风险、入场、止损、仓位、目标、盈亏比">
-<rect width="800" height="430" fill="#F8FAFC"/>
-<rect x="10" y="10" width="780" height="410" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
-<text x="36" y="44" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#1E293B" text-anchor="start" font-weight="600" >把数字写在同一张计划里</text>
-<text x="36" y="66" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >若目标和止损不匹配，就改计划或放弃，而不是先开起来再说。</text>
-<rect x="80" y="90" width="360" height="300" rx="8" fill="#FFFFFF" stroke="#E2E8F0" fill-opacity="1" />
-<text x="100" y="126" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" fill="#1E293B" text-anchor="start" font-weight="600" >一笔做多计划</text>
-<text x="100" y="160" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >账户 / 单笔可亏</text>
-<text x="420" y="160" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#1E293B" text-anchor="end" font-weight="600" >10,000  /  100（1%）</text>
-<line x1="100" y1="172" x2="420" y2="172" stroke="#E2E8F0" stroke-width="1" stroke-linecap="butt"/>
-<text x="100" y="196" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >入场 / 止损</text>
-<text x="420" y="196" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#1E293B" text-anchor="end" font-weight="600" >100  /  95</text>
-<line x1="100" y1="208" x2="420" y2="208" stroke="#E2E8F0" stroke-width="1" stroke-linecap="butt"/>
-<text x="100" y="232" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >每单位风险</text>
-<text x="420" y="232" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#1E293B" text-anchor="end" font-weight="600" >5</text>
-<line x1="100" y1="244" x2="420" y2="244" stroke="#E2E8F0" stroke-width="1" stroke-linecap="butt"/>
-<text x="100" y="268" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >仓位</text>
-<text x="420" y="268" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#1E293B" text-anchor="end" font-weight="600" >100 ÷ 5 = 20</text>
-<line x1="100" y1="280" x2="420" y2="280" stroke="#E2E8F0" stroke-width="1" stroke-linecap="butt"/>
-<text x="100" y="304" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >目标 / 盈亏比</text>
-<text x="420" y="304" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#1E293B" text-anchor="end" font-weight="600" >110  /  2R</text>
-<line x1="100" y1="316" x2="420" y2="316" stroke="#E2E8F0" stroke-width="1" stroke-linecap="butt"/>
-<text x="100" y="350" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#1E293B" text-anchor="start" font-weight="600" >这笔靠什么成立</text>
-<text x="420" y="350" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#2563EB" text-anchor="end" font-weight="700" >赢 2R，亏 1R</text>
-<rect x="470" y="120" width="280" height="240" rx="8" fill="#F1F5F9" fill-opacity="1" />
-<text x="490" y="160" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#1E293B" text-anchor="start" font-weight="600" >若目标只有 102</text>
-<text x="490" y="190" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#C2410C" text-anchor="start" font-weight="700" >盈亏比只有 0.4R</text>
-<text x="490" y="230" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >亏一次要用很多笔</text>
-<text x="490" y="254" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="400" >小小的赢得回来。</text>
-<text x="490" y="290" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="400" >不是必须很大，但必须知道</text>
-<text x="490" y="310" font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="400" >数学上靠什么成立。</text>
+<rect width="800" height="430" fill="#0B0F17"/>
+<rect x="10" y="10" width="780" height="410" rx="10" fill="#141B29" stroke="#2A3548"/>
+<rect x="10" y="10" width="780" height="1" rx="0" fill="#38BDF8" fill-opacity="0.18"/>
+<text x="36" y="44" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#E5E7EB" text-anchor="start" font-weight="600" >把数字写在同一张计划里</text>
+<text x="36" y="66" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9CA3AF" text-anchor="start" font-weight="400" >若目标和止损不匹配，就改计划或放弃，而不是先开起来再说。</text>
+<rect x="80" y="90" width="360" height="300" rx="8" fill="#141B29" stroke="#2A3548" fill-opacity="1" />
+<text x="100" y="126" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" fill="#E5E7EB" text-anchor="start" font-weight="600" >一笔做多计划</text>
+<text x="100" y="160" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9CA3AF" text-anchor="start" font-weight="400" >账户 / 单笔可亏</text>
+<text x="420" y="160" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#E5E7EB" text-anchor="end" font-weight="600" >10,000  /  100（1%）</text>
+<line x1="100" y1="172" x2="420" y2="172" stroke="#2A3548" stroke-width="1" stroke-linecap="butt"/>
+<text x="100" y="196" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9CA3AF" text-anchor="start" font-weight="400" >入场 / 止损</text>
+<text x="420" y="196" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#E5E7EB" text-anchor="end" font-weight="600" >100  /  95</text>
+<line x1="100" y1="208" x2="420" y2="208" stroke="#2A3548" stroke-width="1" stroke-linecap="butt"/>
+<text x="100" y="232" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9CA3AF" text-anchor="start" font-weight="400" >每单位风险</text>
+<text x="420" y="232" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#E5E7EB" text-anchor="end" font-weight="600" >5</text>
+<line x1="100" y1="244" x2="420" y2="244" stroke="#2A3548" stroke-width="1" stroke-linecap="butt"/>
+<text x="100" y="268" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9CA3AF" text-anchor="start" font-weight="400" >仓位</text>
+<text x="420" y="268" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#E5E7EB" text-anchor="end" font-weight="600" >100 ÷ 5 = 20</text>
+<line x1="100" y1="280" x2="420" y2="280" stroke="#2A3548" stroke-width="1" stroke-linecap="butt"/>
+<text x="100" y="304" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9CA3AF" text-anchor="start" font-weight="400" >目标 / 盈亏比</text>
+<text x="420" y="304" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#E5E7EB" text-anchor="end" font-weight="600" >110  /  2R</text>
+<line x1="100" y1="316" x2="420" y2="316" stroke="#2A3548" stroke-width="1" stroke-linecap="butt"/>
+<text x="100" y="350" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#E5E7EB" text-anchor="start" font-weight="600" >这笔靠什么成立</text>
+<text x="420" y="350" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#38BDF8" text-anchor="end" font-weight="700" >赢 2R，亏 1R</text>
+<rect x="470" y="120" width="280" height="240" rx="8" fill="#1A2333" fill-opacity="1" />
+<text x="490" y="160" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#E5E7EB" text-anchor="start" font-weight="600" >若目标只有 102</text>
+<text x="490" y="190" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#F59E0B" text-anchor="start" font-weight="700" >盈亏比只有 0.4R</text>
+<text x="490" y="230" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9CA3AF" text-anchor="start" font-weight="400" >亏一次要用很多笔</text>
+<text x="490" y="254" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9CA3AF" text-anchor="start" font-weight="400" >小小的赢得回来。</text>
+<text x="490" y="290" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#9CA3AF" text-anchor="start" font-weight="400" >不是必须很大，但必须知道</text>
+<text x="490" y="310" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#9CA3AF" text-anchor="start" font-weight="400" >数学上靠什么成立。</text>
 </svg>

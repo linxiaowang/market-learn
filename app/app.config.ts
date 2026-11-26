@@ -1,13 +1,13 @@
 export default defineAppConfig({
   ui: {
     colors: {
-      primary: 'navy',
-      secondary: 'brass',
-      neutral: 'paper',
-      success: 'green',
-      error: 'red',
+      primary: 'cyan',
+      secondary: 'amber',
+      neutral: 'ink',
+      success: 'emerald',
+      error: 'rose',
       warning: 'amber',
-      info: 'navy'
+      info: 'cyan'
     },
     button: {
       defaultVariants: {

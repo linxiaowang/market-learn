@@ -7,68 +7,83 @@
   --font-sans: "Inter Variable", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
   --font-serif: "Newsreader Variable", "Songti SC", "Noto Serif CJK SC", "Noto Serif SC", "STSong", serif;
 
-  --color-navy-50: #f3f6f9;
-  --color-navy-100: #e4eaf1;
-  --color-navy-200: #c5d1e0;
-  --color-navy-300: #9aadc4;
-  --color-navy-400: #6a85a3;
-  --color-navy-500: #3b5c7e;
-  --color-navy-600: #1e3a5f;
-  --color-navy-700: #18304f;
-  --color-navy-800: #12243c;
-  --color-navy-900: #0c1829;
-  --color-navy-950: #070f1a;
+  --color-ink-50: #f4f7fb;
+  --color-ink-100: #e5e7eb;
+  --color-ink-200: #c5cedb;
+  --color-ink-300: #9aa6b8;
+  --color-ink-400: #7b879b;
+  --color-ink-500: #5c687c;
+  --color-ink-600: #3d4a5e;
+  --color-ink-700: #252d3c;
+  --color-ink-800: #1a2333;
+  --color-ink-900: #141b29;
+  --color-ink-950: #0b0f17;
 
-  --color-brass-50: #fbf6ee;
-  --color-brass-100: #f4e6d0;
-  --color-brass-200: #e8cda6;
-  --color-brass-300: #d4ae72;
-  --color-brass-400: #c3924c;
-  --color-brass-500: #b45309;
-  --color-brass-600: #9a4a0c;
-  --color-brass-700: #7c3c10;
-  --color-brass-800: #5c2e10;
-  --color-brass-900: #3d200c;
-  --color-brass-950: #241308;
+  --color-cyan-50: #ecfeff;
+  --color-cyan-100: #cffafe;
+  --color-cyan-200: #a5f3fc;
+  --color-cyan-300: #67e8f9;
+  --color-cyan-400: #22d3ee;
+  --color-cyan-500: #22d3ee;
+  --color-cyan-600: #0891b2;
+  --color-cyan-700: #0e7490;
+  --color-cyan-800: #155e75;
+  --color-cyan-900: #164e63;
+  --color-cyan-950: #083344;
 
-  --color-paper-50: #fcfaf4;
-  --color-paper-100: #f3eee4;
-  --color-paper-200: #e8e0d1;
-  --color-paper-300: #d6cbb6;
-  --color-paper-400: #b9ab93;
-  --color-paper-500: #9a8b73;
-  --color-paper-600: #6f6350;
-  --color-paper-700: #524a3d;
-  --color-paper-800: #3a352c;
-  --color-paper-900: #261f18;
-  --color-paper-950: #1a1714;
+  --color-emerald-50: #ecfdf5;
+  --color-emerald-100: #d1fae5;
+  --color-emerald-200: #a7f3d0;
+  --color-emerald-300: #6ee7b7;
+  --color-emerald-400: #34d399;
+  --color-emerald-500: #10b981;
+  --color-emerald-600: #059669;
+  --color-emerald-700: #047857;
+  --color-emerald-800: #065f46;
+  --color-emerald-900: #064e3b;
+  --color-emerald-950: #022c22;
+
+  --color-rose-50: #fff1f2;
+  --color-rose-100: #ffe4e6;
+  --color-rose-200: #fecdd3;
+  --color-rose-300: #fda4af;
+  --color-rose-400: #fb7185;
+  --color-rose-500: #f43f5e;
+  --color-rose-600: #e11d48;
+  --color-rose-700: #be123c;
+  --color-rose-800: #9f1239;
+  --color-rose-900: #881337;
+  --color-rose-950: #4c0519;
 }
 
 html {
   font-feature-settings: "ss01" on, "cv11" on;
-  background-color: var(--color-paper-100);
+  background-color: #0b0f17;
+  color-scheme: dark;
 }
 
 body {
-  background-color: var(--color-paper-100);
-  color: var(--color-paper-900);
+  background-color: #0b0f17;
+  color: #e5e7eb;
   font-variant-numeric: tabular-nums;
 }
 
 @utility kicker {
   font-family: var(--font-sans);
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   font-weight: 600;
-  letter-spacing: 0.12em;
-  color: var(--color-brass-500);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-cyan-400);
 }
 
 @utility eyebrow {
   font-family: var(--font-sans);
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   font-weight: 600;
-  letter-spacing: 0.12em;
-  color: var(--color-brass-500);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-cyan-400);
 }
 
 @utility lesson-prose {
@@ -84,9 +99,8 @@ body {
 
   & h2,
   & h3 {
-    font-family: var(--font-serif);
     font-weight: 600;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.03em;
     color: var(--ui-text-highlighted);
   }
 }
@@ -96,15 +110,36 @@ body {
   letter-spacing: -0.02em;
 }
 
-@utility masthead-rule {
-  box-shadow: inset 0 2px 0 var(--color-navy-600), inset 0 5px 0 var(--color-brass-500);
-}
-
 @utility figure-plate {
   overflow: hidden;
-  border: 1px solid var(--color-paper-300);
-  background: var(--color-paper-50);
-  box-shadow: 0 1px 0 rgb(28 24 20 / 0.04);
+  border: 1px solid rgb(255 255 255 / 0.08);
+  background: #0e1522;
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.06),
+    0 16px 40px rgb(0 0 0 / 0.35);
+}
+
+@utility hero-atmosphere {
+  background-color: #0b0f17;
+  background-image:
+    radial-gradient(ellipse 70% 55% at 78% -8%, rgb(34 211 238 / 0.14), transparent 55%),
+    radial-gradient(ellipse 45% 40% at 8% 100%, rgb(16 185 129 / 0.08), transparent 55%),
+    linear-gradient(rgb(255 255 255 / 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 255 255 / 0.035) 1px, transparent 1px);
+  background-size: auto, auto, 56px 56px, 56px 56px;
+}
+
+@utility page-shell {
+  background-color: #0b0f17;
+}
+
+@utility glass-card {
+  border: 1px solid rgb(255 255 255 / 0.08);
+  background: rgb(20 27 41 / 0.82);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.06),
+    0 20px 50px rgb(0 0 0 / 0.35);
+  backdrop-filter: blur(16px);
 }
 
 @media (prefers-reduced-motion: reduce) {
