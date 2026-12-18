@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" width="840" height="400" role="img" aria-label="MACD 八大经典形态 · 零轴下筑底转强四式">
+
+  <rect x="0" y="0" width="840" height="400" rx="16" fill="#0B111E"/>
+  <rect x="0.5" y="0.5" width="839" height="399" rx="16" fill="none" stroke="#273449" stroke-width="1"/>
+  <line x1="28" y1="76" x2="812" y2="76" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="124" x2="812" y2="124" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="172" x2="812" y2="172" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="220" x2="812" y2="220" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="268" x2="812" y2="268" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="316" x2="812" y2="316" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="364" x2="812" y2="364" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="28" y="34" fill="#F1F5F9" font-size="16" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">MACD 八大经典形态 · 零轴下筑底转强四式</text>
+  <text x="28" y="54" fill="#94A3B8" font-size="12" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">抛压枯竭的底部结构，适合结合支撑位轻仓左侧观察与突破加仓</text>
+  <line x1="28" y1="64" x2="812" y2="64" stroke="#273449" stroke-width="1"/>
+
+<rect x="28" y="78" width="184" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="28" y="78" width="184" height="3" rx="1.5" fill="#22D3EE" opacity="0.85"/><text x="42" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">5. 天鹅展翅</text>
+<line x1="42" y1="180" x2="198" y2="180" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="190" y="174" fill="#94A3B8" font-size="11" text-anchor="end" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">0轴</text>
+<polyline points="52,290 104,256 144,262 196,224" fill="none" stroke="#F59E0B" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="52,284 104,238 144,256 196,200" fill="none" stroke="#22D3EE" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="120" y="344" fill="#22D3EE" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">零轴下金叉回抽不死叉</text>
+<rect x="228" y="78" width="184" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="228" y="78" width="184" height="3" rx="1.5" fill="#22D3EE" opacity="0.85"/><text x="242" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">6. 小鸭出水</text>
+<line x1="242" y1="180" x2="398" y2="180" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="390" y="174" fill="#94A3B8" font-size="11" text-anchor="end" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">0轴</text>
+<polyline points="250,292 294,254 336,260 394,226" fill="none" stroke="#F59E0B" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="250,286 294,236 336,270 394,200" fill="none" stroke="#22D3EE" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="320" y="344" fill="#22D3EE" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">零轴下金叉→弱死叉→再金</text>
+<rect x="428" y="78" width="184" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="428" y="78" width="184" height="3" rx="1.5" fill="#22D3EE" opacity="0.85"/><text x="442" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">7. 海底电缆</text>
+<line x1="442" y1="180" x2="598" y2="180" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="590" y="174" fill="#94A3B8" font-size="11" text-anchor="end" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">0轴</text>
+<polyline points="450,274 506,272 546,271 594,230" fill="none" stroke="#F59E0B" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450,270 506,268 546,268 594,206" fill="none" stroke="#22D3EE" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="520" y="344" fill="#22D3EE" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">零轴下长期粘合后发散</text>
+<rect x="628" y="78" width="184" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="628" y="78" width="184" height="3" rx="1.5" fill="#22D3EE" opacity="0.85"/><text x="642" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">8. 海底捞月</text>
+<line x1="642" y1="180" x2="798" y2="180" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="790" y="174" fill="#94A3B8" font-size="11" text-anchor="end" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">0轴</text>
+<polyline points="650,294 692,268 732,272 792,228" fill="none" stroke="#F59E0B" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="650,300 692,256 732,276 792,202" fill="none" stroke="#22D3EE" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="720" y="344" fill="#22D3EE" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">零轴下底背离二次金叉</text>
+</svg>

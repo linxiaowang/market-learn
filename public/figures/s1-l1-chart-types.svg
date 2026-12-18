@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" width="840" height="400" role="img" aria-label="三种主流价格图表对比">
+
+  <rect x="0" y="0" width="840" height="400" rx="16" fill="#0B111E"/>
+  <rect x="0.5" y="0.5" width="839" height="399" rx="16" fill="none" stroke="#273449" stroke-width="1"/>
+  <line x1="28" y1="76" x2="812" y2="76" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="124" x2="812" y2="124" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="172" x2="812" y2="172" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="220" x2="812" y2="220" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="268" x2="812" y2="268" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="316" x2="812" y2="316" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="364" x2="812" y2="364" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="28" y="34" fill="#F1F5F9" font-size="16" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">三种主流价格图表对比</text>
+  <text x="28" y="54" fill="#94A3B8" font-size="12" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">同样一段行情：蜡烛图在视觉效率与博弈信息密度上全面胜出</text>
+  <line x1="28" y1="64" x2="812" y2="64" stroke="#273449" stroke-width="1"/>
+
+<rect x="28" y="78" width="248" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="28" y="78" width="248" height="3" rx="1.5" fill="#94A3B8" opacity="0.85"/><text x="42" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">折线图（仅收盘价）</text>
+<polyline points="56,290 96,250 136,268 176,210 216,172 252,195" fill="none" stroke="#22D3EE" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="56" cy="290" r="3.5" fill="#22D3EE"/>
+<circle cx="96" cy="250" r="3.5" fill="#22D3EE"/>
+<circle cx="136" cy="268" r="3.5" fill="#22D3EE"/>
+<circle cx="176" cy="210" r="3.5" fill="#22D3EE"/>
+<circle cx="216" cy="172" r="3.5" fill="#22D3EE"/>
+<circle cx="252" cy="195" r="3.5" fill="#22D3EE"/>
+<text x="152" y="345" fill="#94A3B8" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">轮廓干净，但隐藏了盘中剧烈洗盘</text>
+<rect x="296" y="78" width="248" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="296" y="78" width="248" height="3" rx="1.5" fill="#F59E0B" opacity="0.85"/><text x="310" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">柱状图（美国线 OHLC）</text>
+<line x1="332" y1="236" x2="332" y2="315" stroke="#10B981" stroke-width="2.2"/>
+<line x1="325" y1="300" x2="332" y2="300" stroke="#10B981" stroke-width="2.2"/>
+<line x1="332" y1="250" x2="339" y2="250" stroke="#10B981" stroke-width="2.2"/>
+<line x1="374" y1="240" x2="374" y2="286" stroke="#F43F5E" stroke-width="2.2"/>
+<line x1="367" y1="250" x2="374" y2="250" stroke="#F43F5E" stroke-width="2.2"/>
+<line x1="374" y1="272" x2="381" y2="272" stroke="#F43F5E" stroke-width="2.2"/>
+<line x1="416" y1="195" x2="416" y2="280" stroke="#10B981" stroke-width="2.2"/>
+<line x1="409" y1="270" x2="416" y2="270" stroke="#10B981" stroke-width="2.2"/>
+<line x1="416" y1="210" x2="423" y2="210" stroke="#10B981" stroke-width="2.2"/>
+<line x1="458" y1="158" x2="458" y2="224" stroke="#10B981" stroke-width="2.2"/>
+<line x1="451" y1="212" x2="458" y2="212" stroke="#10B981" stroke-width="2.2"/>
+<line x1="458" y1="170" x2="465" y2="170" stroke="#10B981" stroke-width="2.2"/>
+<line x1="500" y1="160" x2="500" y2="218" stroke="#F43F5E" stroke-width="2.2"/>
+<line x1="493" y1="174" x2="500" y2="174" stroke="#F43F5E" stroke-width="2.2"/>
+<line x1="500" y1="198" x2="507" y2="198" stroke="#F43F5E" stroke-width="2.2"/>
+<text x="420" y="345" fill="#94A3B8" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">信息完整，但连续排布时辨识慢</text>
+<rect x="564" y="78" width="248" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="564" y="78" width="248" height="3" rx="1.5" fill="#10B981" opacity="0.85"/><text x="578" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">蜡烛图（K 线 · 绿涨红跌）</text>
+<line x1="600" y1="236" x2="600" y2="315" stroke="#10B981" stroke-width="2" stroke-linecap="round"/><rect x="591.0" y="250" width="18" height="50" rx="2" fill="#10B981"/>
+<line x1="642" y1="240" x2="642" y2="286" stroke="#F43F5E" stroke-width="2" stroke-linecap="round"/><rect x="633.0" y="250" width="18" height="22" rx="2" fill="#F43F5E"/>
+<line x1="684" y1="195" x2="684" y2="280" stroke="#10B981" stroke-width="2" stroke-linecap="round"/><rect x="675.0" y="210" width="18" height="60" rx="2" fill="#10B981"/>
+<line x1="726" y1="158" x2="726" y2="224" stroke="#10B981" stroke-width="2" stroke-linecap="round"/><rect x="717.0" y="170" width="18" height="42" rx="2" fill="#10B981"/>
+<line x1="768" y1="160" x2="768" y2="218" stroke="#F43F5E" stroke-width="2" stroke-linecap="round"/><rect x="759.0" y="174" width="18" height="24" rx="2" fill="#F43F5E"/>
+<text x="688" y="345" fill="#94A3B8" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">一眼看穿多空胜负与影线拒绝</text>
+</svg>

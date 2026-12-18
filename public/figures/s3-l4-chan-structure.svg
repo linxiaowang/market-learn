@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" width="840" height="400" role="img" aria-label="缠论四级几何提纯：分型 → 笔 → 线段">
+
+  <rect x="0" y="0" width="840" height="400" rx="16" fill="#0B111E"/>
+  <rect x="0.5" y="0.5" width="839" height="399" rx="16" fill="none" stroke="#273449" stroke-width="1"/>
+  <line x1="28" y1="76" x2="812" y2="76" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="124" x2="812" y2="124" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="172" x2="812" y2="172" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="220" x2="812" y2="220" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="268" x2="812" y2="268" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="316" x2="812" y2="316" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="364" x2="812" y2="364" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="28" y="34" fill="#F1F5F9" font-size="16" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">缠论四级几何提纯：分型 → 笔 → 线段</text>
+  <text x="28" y="54" fill="#94A3B8" font-size="12" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">先消除包含关系，再用严格几何规则把杂乱波动还原为清晰波段</text>
+  <line x1="28" y1="64" x2="812" y2="64" stroke="#273449" stroke-width="1"/>
+
+<rect x="28" y="78" width="248" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="28" y="78" width="248" height="3" rx="1.5" fill="#22D3EE" opacity="0.85"/><text x="42" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">1. 顶分型 & 底分型</text>
+<line x1="86" y1="160" x2="86" y2="210" stroke="#10B981" stroke-width="2" stroke-linecap="round"/><rect x="79.0" y="170" width="14" height="30" rx="2" fill="#10B981"/>
+<line x1="112" y1="124" x2="112" y2="180" stroke="#10B981" stroke-width="2" stroke-linecap="round"/><rect x="105.0" y="136" width="14" height="36" rx="2" fill="#10B981"/>
+<line x1="138" y1="140" x2="138" y2="196" stroke="#F43F5E" stroke-width="2" stroke-linecap="round"/><rect x="131.0" y="144" width="14" height="42" rx="2" fill="#F43F5E"/>
+<text x="112" y="114" fill="#FB7185" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">顶分型</text>
+<line x1="176" y1="236" x2="176" y2="286" stroke="#F43F5E" stroke-width="2" stroke-linecap="round"/><rect x="169.0" y="242" width="14" height="34" rx="2" fill="#F43F5E"/>
+<line x1="202" y1="266" x2="202" y2="318" stroke="#F43F5E" stroke-width="2" stroke-linecap="round"/><rect x="195.0" y="274" width="14" height="32" rx="2" fill="#F43F5E"/>
+<line x1="228" y1="250" x2="228" y2="304" stroke="#10B981" stroke-width="2" stroke-linecap="round"/><rect x="221.0" y="258" width="14" height="40" rx="2" fill="#10B981"/>
+<text x="202" y="336" fill="#34D399" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">底分型</text>
+<rect x="296" y="78" width="248" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="296" y="78" width="248" height="3" rx="1.5" fill="#10B981" opacity="0.85"/><text x="310" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">2. 笔（顶底间≥1独立K）</text>
+<polyline points="330,305 418,145 508,290" fill="none" stroke="#34D399" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="330" cy="305" r="4.5" fill="#10B981"/>
+<circle cx="418" cy="145" r="4.5" fill="#F43F5E"/>
+<circle cx="508" cy="290" r="4.5" fill="#10B981"/>
+<text x="370" y="218" fill="#34D399" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">向上笔</text>
+<text x="476" y="218" fill="#FB7185" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">向下笔</text>
+<text x="420" y="344" fill="#94A3B8" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">规范化交替连接所有顶底</text>
+<rect x="564" y="78" width="248" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="564" y="78" width="248" height="3" rx="1.5" fill="#F59E0B" opacity="0.85"/><text x="578" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">3. 线段（≥3笔且有重叠）</text>
+<rect x="586" y="188" width="204" height="58" rx="4" fill="#22D3EE" opacity="0.14"/>
+<polyline points="592,310 656,168 696,248 776,126" fill="none" stroke="#94A3B8" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<polyline points="592,310 776,126" fill="none" stroke="#F59E0B" stroke-width="3.0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="690" y="218" fill="#22D3EE" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">前三笔重叠区</text>
+<text x="688" y="344" fill="#94A3B8" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">线段只会被另一条线段破坏</text>
+</svg>

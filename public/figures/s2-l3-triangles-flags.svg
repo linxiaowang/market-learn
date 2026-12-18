@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" width="840" height="400" role="img" aria-label="中继持续形态：上升三角形与下降旗形">
+
+  <rect x="0" y="0" width="840" height="400" rx="16" fill="#0B111E"/>
+  <rect x="0.5" y="0.5" width="839" height="399" rx="16" fill="none" stroke="#273449" stroke-width="1"/>
+  <line x1="28" y1="76" x2="812" y2="76" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="124" x2="812" y2="124" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="172" x2="812" y2="172" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="220" x2="812" y2="220" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="268" x2="812" y2="268" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="316" x2="812" y2="316" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="364" x2="812" y2="364" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="28" y="34" fill="#F1F5F9" font-size="16" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">中继持续形态：上升三角形与下降旗形</text>
+  <text x="28" y="54" fill="#94A3B8" font-size="12" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">整理期间缩量收敛，顺主趋势放量突破后延续第二波行情</text>
+  <line x1="28" y1="64" x2="812" y2="64" stroke="#273449" stroke-width="1"/>
+
+<rect x="28" y="78" width="382" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="28" y="78" width="382" height="3" rx="1.5" fill="#22D3EE" opacity="0.85"/><text x="42" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">上升三角形（2/3–3/4 区域放量突破）</text>
+<line x1="88" y1="176" x2="352" y2="176" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="4 3"/>
+<line x1="88" y1="304" x2="352" y2="176" stroke="#10B981" stroke-width="1.8" stroke-dasharray="4 3"/>
+<polyline points="56,336 118,176 156,268 200,176 236,230 268,176 312,118" fill="none" stroke="#34D399" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="275" y="162" fill="#34D399" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">最佳突破区</text>
+<text x="220" y="344" fill="#94A3B8" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">低点不断抬高，上方水平阻力终被买穿</text>
+<rect x="430" y="78" width="382" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="430" y="78" width="382" height="3" rx="1.5" fill="#10B981" opacity="0.85"/><text x="444" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">上升趋势中的下降旗形（旗杆等距 H）</text>
+<polyline points="470,326 546,170" fill="none" stroke="#10B981" stroke-width="3.0" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="546" y1="166" x2="672" y2="210" stroke="#22D3EE" stroke-width="1.8" stroke-dasharray="4 3"/>
+<line x1="546" y1="216" x2="672" y2="260" stroke="#22D3EE" stroke-width="1.8" stroke-dasharray="4 3"/>
+<polyline points="546,170 576,224 602,188 632,242 656,204 702,152 766,108" fill="none" stroke="#34D399" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="498" y="245" fill="#34D399" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">旗杆 H</text>
+<text x="612" y="282" fill="#22D3EE" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">缩量反向微倾整理</text>
+<text x="724" y="140" fill="#34D399" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">突破上沿续涨</text>
+</svg>

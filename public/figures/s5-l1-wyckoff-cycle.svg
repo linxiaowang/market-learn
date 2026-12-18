@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" width="840" height="400" role="img" aria-label="威科夫市场四阶段循环">
+
+  <rect x="0" y="0" width="840" height="400" rx="16" fill="#0B111E"/>
+  <rect x="0.5" y="0.5" width="839" height="399" rx="16" fill="none" stroke="#273449" stroke-width="1"/>
+  <line x1="28" y1="76" x2="812" y2="76" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="124" x2="812" y2="124" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="172" x2="812" y2="172" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="220" x2="812" y2="220" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="268" x2="812" y2="268" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="316" x2="812" y2="316" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="364" x2="812" y2="364" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="28" y="34" fill="#F1F5F9" font-size="16" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">威科夫市场四阶段循环</text>
+  <text x="28" y="54" fill="#94A3B8" font-size="12" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">穿透图形表象，识别主力吸筹建仓与高位派发的核心周期</text>
+  <line x1="28" y1="64" x2="812" y2="64" stroke="#273449" stroke-width="1"/>
+
+<rect x="28" y="78" width="784" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="28" y="78" width="784" height="3" rx="1.5" fill="#A78BFA" opacity="0.85"/><text x="42" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">威科夫市场四阶段循环（综合人资金轨迹）</text>
+<rect x="52" y="246" width="176" height="84" rx="4" fill="#10B981" opacity="0.12"/>
+<rect x="436" y="110" width="176" height="84" rx="4" fill="#F43F5E" opacity="0.12"/>
+<polyline points="60,292 92,260 124,314 156,264 190,326 222,256 276,212 310,232 382,148 436,128 468,178 506,124 542,182 576,114 608,186 666,238 698,212 768,326" fill="none" stroke="#22D3EE" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="140" y="238" fill="#34D399" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">1. 吸筹（Accumulation）</text>
+<text x="330" y="142" fill="#10B981" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">2. 拉升（Markup）</text>
+<text x="524" y="102" fill="#FB7185" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">3. 派发（Distribution）</text>
+<text x="718" y="254" fill="#F43F5E" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">4. 下跌（Markdown）</text>
+<text x="420" y="356" fill="#94A3B8" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">因果定律：底部/顶部横盘筹码换手越久（因），拉升/下跌波段越长（果）</text>
+</svg>

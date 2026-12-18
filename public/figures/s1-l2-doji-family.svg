@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" width="840" height="400" role="img" aria-label="十字星家族四形态">
+
+  <rect x="0" y="0" width="840" height="400" rx="16" fill="#0B111E"/>
+  <rect x="0.5" y="0.5" width="839" height="399" rx="16" fill="none" stroke="#273449" stroke-width="1"/>
+  <line x1="28" y1="76" x2="812" y2="76" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="124" x2="812" y2="124" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="172" x2="812" y2="172" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="220" x2="812" y2="220" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="268" x2="812" y2="268" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="316" x2="812" y2="316" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="364" x2="812" y2="364" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="28" y="34" fill="#F1F5F9" font-size="16" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">十字星家族四形态</text>
+  <text x="28" y="54" fill="#94A3B8" font-size="12" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">横盘中的十字星是噪音，单边趋势末端的十字星是刹车灯</text>
+  <line x1="28" y1="64" x2="812" y2="64" stroke="#273449" stroke-width="1"/>
+
+<rect x="40" y="86" width="170" height="282" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="40" y="86" width="170" height="3" rx="1.5" fill="#22D3EE" opacity="0.85"/><text x="54" y="110" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">普通十字星</text>
+<line x1="125" y1="155" x2="125" y2="275" stroke="#22D3EE" stroke-width="2.5"/>
+<line x1="103" y1="215" x2="147" y2="215" stroke="#22D3EE" stroke-width="3.5"/>
+<text x="125" y="344" fill="#22D3EE" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">多空暂时均衡</text>
+<rect x="235" y="86" width="170" height="282" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="235" y="86" width="170" height="3" rx="1.5" fill="#F59E0B" opacity="0.85"/><text x="249" y="110" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">长腿十字线</text>
+<line x1="320" y1="118" x2="320" y2="312" stroke="#F59E0B" stroke-width="2.5"/>
+<line x1="298" y1="215" x2="342" y2="215" stroke="#F59E0B" stroke-width="3.5"/>
+<text x="320" y="344" fill="#F59E0B" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">剧烈扫荡与分歧</text>
+<rect x="430" y="86" width="170" height="282" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="430" y="86" width="170" height="3" rx="1.5" fill="#10B981" opacity="0.85"/><text x="444" y="110" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">T 字线（蜻蜓）</text>
+<line x1="515" y1="142" x2="515" y2="305" stroke="#10B981" stroke-width="2.5"/>
+<line x1="493" y1="142" x2="537" y2="142" stroke="#10B981" stroke-width="3.5"/>
+<text x="515" y="344" fill="#10B981" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">低位强买盘托底</text>
+<rect x="625" y="86" width="170" height="282" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="625" y="86" width="170" height="3" rx="1.5" fill="#F43F5E" opacity="0.85"/><text x="639" y="110" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">墓碑十字线</text>
+<line x1="710" y1="128" x2="710" y2="295" stroke="#F43F5E" stroke-width="2.5"/>
+<line x1="688" y1="295" x2="732" y2="295" stroke="#F43F5E" stroke-width="3.5"/>
+<text x="710" y="344" fill="#F43F5E" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">高位冲高被砸穿</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" width="840" height="400" role="img" aria-label="道氏结构：三种市场环境的客观定义">
+
+  <rect x="0" y="0" width="840" height="400" rx="16" fill="#0B111E"/>
+  <rect x="0.5" y="0.5" width="839" height="399" rx="16" fill="none" stroke="#273449" stroke-width="1"/>
+  <line x1="28" y1="76" x2="812" y2="76" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="124" x2="812" y2="124" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="172" x2="812" y2="172" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="220" x2="812" y2="220" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="268" x2="812" y2="268" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="316" x2="812" y2="316" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="364" x2="812" y2="364" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="28" y="34" fill="#F1F5F9" font-size="16" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">道氏结构：三种市场环境的客观定义</text>
+  <text x="28" y="54" fill="#94A3B8" font-size="12" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">先通过高低点序列识别市场环境，再决定用趋势工具还是震荡工具</text>
+  <line x1="28" y1="64" x2="812" y2="64" stroke="#273449" stroke-width="1"/>
+
+<rect x="28" y="78" width="248" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="28" y="78" width="248" height="3" rx="1.5" fill="#10B981" opacity="0.85"/><text x="42" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">上升趋势（HH / HL）</text>
+<polyline points="48,305 96,225 126,260 174,175 206,210 254,125" fill="none" stroke="#34D399" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="96" y="214" fill="#34D399" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">HH</text>
+<text x="126" y="276" fill="#22D3EE" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">HL</text>
+<text x="174" y="164" fill="#34D399" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">HH</text>
+<text x="206" y="226" fill="#22D3EE" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">HL</text>
+<text x="254" y="116" fill="#34D399" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">HH</text>
+<text x="152" y="344" fill="#94A3B8" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">高点与低点依次抬高</text>
+<rect x="296" y="78" width="248" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="296" y="78" width="248" height="3" rx="1.5" fill="#F43F5E" opacity="0.85"/><text x="310" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">下降趋势（LH / LL）</text>
+<polyline points="316,130 364,215 394,178 442,265 474,228 522,315" fill="none" stroke="#FB7185" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="364" y="232" fill="#FB7185" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">LL</text>
+<text x="394" y="168" fill="#F59E0B" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">LH</text>
+<text x="442" y="282" fill="#FB7185" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">LL</text>
+<text x="474" y="218" fill="#F59E0B" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">LH</text>
+<text x="420" y="344" fill="#94A3B8" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">高点与低点依次压低</text>
+<rect x="564" y="78" width="248" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="564" y="78" width="248" height="3" rx="1.5" fill="#F59E0B" opacity="0.85"/><text x="578" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">横向震荡（无趋势区间）</text>
+<rect x="584" y="166" width="208" height="126" rx="4" fill="#F59E0B" opacity="0.1"/>
+<line x1="584" y1="166" x2="792" y2="166" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="584" y1="292" x2="792" y2="292" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polyline points="590,265 626,170 664,286 704,172 744,288 784,180" fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="688" y="344" fill="#94A3B8" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">高低点水平交错，用箱体思路</text>
+</svg>

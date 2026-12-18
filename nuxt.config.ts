@@ -40,12 +40,6 @@ export default defineNuxtConfig({
 
   compatibilityDate: '2026-06-30',
 
-  nitro: {
-    externals: {
-      external: ['better-sqlite3']
-    }
-  },
-
   eslint: {
     config: {
       stylistic: {

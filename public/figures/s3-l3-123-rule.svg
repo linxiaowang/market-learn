@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" width="840" height="400" role="img" aria-label="趋势反转判定：1-2-3 准则与 2B 假突破">
+
+  <rect x="0" y="0" width="840" height="400" rx="16" fill="#0B111E"/>
+  <rect x="0.5" y="0.5" width="839" height="399" rx="16" fill="none" stroke="#273449" stroke-width="1"/>
+  <line x1="28" y1="76" x2="812" y2="76" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="124" x2="812" y2="124" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="172" x2="812" y2="172" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="220" x2="812" y2="220" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="268" x2="812" y2="268" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="316" x2="812" y2="316" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="364" x2="812" y2="364" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="28" y="34" fill="#F1F5F9" font-size="16" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">趋势反转判定：1-2-3 准则与 2B 假突破</text>
+  <text x="28" y="54" fill="#94A3B8" font-size="12" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">破趋势线只是刹车；不再创新高 + 跌破前低才正式确认趋势掉头</text>
+  <line x1="28" y1="64" x2="812" y2="64" stroke="#273449" stroke-width="1"/>
+
+<rect x="28" y="78" width="382" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="28" y="78" width="382" height="3" rx="1.5" fill="#F43F5E" opacity="0.85"/><text x="42" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">1-2-3 趋势反转准则（三步确认）</text>
+<line x1="56" y1="322" x2="270" y2="112" stroke="#10B981" stroke-width="1.8" stroke-dasharray="4 3"/>
+<line x1="172" y1="246" x2="378" y2="246" stroke="#F59E0B" stroke-width="1.6" stroke-dasharray="4 3"/>
+<polyline points="66,312 168,128 222,246 278,174 324,246 376,336" fill="none" stroke="#FB7185" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="194" y="194" fill="#F59E0B" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">① 破趋势线</text>
+<text x="278" y="162" fill="#F59E0B" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">② 不再创新高</text>
+<text x="342" y="264" fill="#FB7185" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">③ 破前低确认</text>
+<rect x="430" y="78" width="382" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="430" y="78" width="382" height="3" rx="1.5" fill="#F59E0B" opacity="0.85"/><text x="444" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">2B 假突破结构（左侧提前预警）</text>
+<line x1="468" y1="154" x2="778" y2="154" stroke="#22D3EE" stroke-width="1.6" stroke-dasharray="4 3"/>
+<polyline points="466,312 558,154 620,246 674,134 712,176 776,326" fill="none" stroke="#FB7185" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="674" cy="134" r="5.5" fill="#F59E0B"/>
+<text x="674" y="120" fill="#F59E0B" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">刺破前高迅速跌回（2B）</text>
+<text x="620" y="344" fill="#94A3B8" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">止损置于假突破高点外，盈亏比极高</text>
+</svg>

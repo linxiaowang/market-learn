@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" width="840" height="400" role="img" aria-label="水平支撑阻力带与角色互换（S/R Flip）">
+
+  <rect x="0" y="0" width="840" height="400" rx="16" fill="#0B111E"/>
+  <rect x="0.5" y="0.5" width="839" height="399" rx="16" fill="none" stroke="#273449" stroke-width="1"/>
+  <line x1="28" y1="76" x2="812" y2="76" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="124" x2="812" y2="124" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="172" x2="812" y2="172" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="220" x2="812" y2="220" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="268" x2="812" y2="268" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="316" x2="812" y2="316" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="364" x2="812" y2="364" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="28" y="34" fill="#F1F5F9" font-size="16" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">水平支撑阻力带与角色互换（S/R Flip）</text>
+  <text x="28" y="54" fill="#94A3B8" font-size="12" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">把支撑阻力当成一个有厚度的区域带，重点捕捉突破后的回踩确认</text>
+  <line x1="28" y1="64" x2="812" y2="64" stroke="#273449" stroke-width="1"/>
+
+<rect x="28" y="78" width="784" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="28" y="78" width="784" height="3" rx="1.5" fill="#10B981" opacity="0.85"/><text x="42" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">水平关键带与支撑阻力角色互换（Break & Retest）</text>
+<rect x="56" y="208" width="728" height="32" rx="4" fill="#F59E0B" opacity="0.16"/>
+<line x1="56" y1="208" x2="784" y2="208" stroke="#F59E0B" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="56" y1="240" x2="784" y2="240" stroke="#F59E0B" stroke-width="1.3" stroke-dasharray="4 3"/>
+<polyline points="70,328 165,222 240,305 330,220 400,292 495,148 576,218 745,112" fill="none" stroke="#34D399" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="165" y="198" fill="#FB7185" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">阻力受阻 1</text>
+<text x="330" y="198" fill="#FB7185" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">阻力受阻 2</text>
+<text x="486" y="136" fill="#34D399" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">放量有效突破</text>
+<circle cx="576" cy="218" r="6" fill="#10B981"/>
+<text x="590" y="260" fill="#34D399" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">旧阻力 → 新支撑（回踩确认买点）</text>
+</svg>

@@ -31,3 +31,6 @@ logs
 # Python cache from figure generators
 __pycache__/
 *.pyc
+
+# Vercel build output
+.vercel

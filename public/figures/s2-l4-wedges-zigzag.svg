@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" width="840" height="400" role="img" aria-label="楔形与 ABC 之字形调整">
+
+  <rect x="0" y="0" width="840" height="400" rx="16" fill="#0B111E"/>
+  <rect x="0.5" y="0.5" width="839" height="399" rx="16" fill="none" stroke="#273449" stroke-width="1"/>
+  <line x1="28" y1="76" x2="812" y2="76" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="124" x2="812" y2="124" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="172" x2="812" y2="172" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="220" x2="812" y2="220" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="268" x2="812" y2="268" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="316" x2="812" y2="316" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="364" x2="812" y2="364" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="28" y="34" fill="#F1F5F9" font-size="16" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">楔形与 ABC 之字形调整</text>
+  <text x="28" y="54" fill="#94A3B8" font-size="12" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">楔形看反方向破位，ABC 三波回调配合黄金分割 0.382–0.618 顺势接力</text>
+  <line x1="28" y1="64" x2="812" y2="64" stroke="#273449" stroke-width="1"/>
+
+<rect x="28" y="78" width="248" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="28" y="78" width="248" height="3" rx="1.5" fill="#10B981" opacity="0.85"/><text x="42" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">下降楔形（偏看涨）</text>
+<line x1="60" y1="162" x2="236" y2="238" stroke="#22D3EE" stroke-width="1.6" stroke-dasharray="4 3"/>
+<line x1="60" y1="224" x2="236" y2="262" stroke="#22D3EE" stroke-width="1.6" stroke-dasharray="4 3"/>
+<polyline points="46,300 74,168 110,232 144,198 176,248 206,226 252,148" fill="none" stroke="#34D399" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="152" y="344" fill="#94A3B8" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">下探幅度递减，向上突破</text>
+<rect x="296" y="78" width="248" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="296" y="78" width="248" height="3" rx="1.5" fill="#F43F5E" opacity="0.85"/><text x="310" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">上升楔形（偏看跌）</text>
+<line x1="328" y1="224" x2="504" y2="162" stroke="#22D3EE" stroke-width="1.6" stroke-dasharray="4 3"/>
+<line x1="328" y1="286" x2="504" y2="186" stroke="#22D3EE" stroke-width="1.6" stroke-dasharray="4 3"/>
+<polyline points="314,138 344,276 380,206 412,242 446,184 474,204 518,308" fill="none" stroke="#FB7185" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="344" fill="#94A3B8" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">新高乏力，跌破下沿加速</text>
+<rect x="564" y="78" width="248" height="294" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="564" y="78" width="248" height="3" rx="1.5" fill="#F59E0B" opacity="0.85"/><text x="578" y="102" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">ABC 之字形三波回调</text>
+<rect x="584" y="232" width="208" height="44" rx="4" fill="#F59E0B" opacity="0.14"/>
+<polyline points="584,318 642,140 682,222 710,186 744,258 794,128" fill="none" stroke="#34D399" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="682" y="238" fill="#F59E0B" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">A</text>
+<text x="710" y="176" fill="#F59E0B" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">B</text>
+<text x="744" y="276" fill="#F59E0B" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">C (0.5-0.618)</text>
+<text x="688" y="344" fill="#94A3B8" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">C 浪企稳为顺势接回区</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" width="840" height="400" role="img" aria-label="职业交易系统四步闭环">
+
+  <rect x="0" y="0" width="840" height="400" rx="16" fill="#0B111E"/>
+  <rect x="0.5" y="0.5" width="839" height="399" rx="16" fill="none" stroke="#273449" stroke-width="1"/>
+  <line x1="28" y1="76" x2="812" y2="76" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="124" x2="812" y2="124" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="172" x2="812" y2="172" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="220" x2="812" y2="220" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="268" x2="812" y2="268" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="316" x2="812" y2="316" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/><line x1="28" y1="364" x2="812" y2="364" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="28" y="34" fill="#F1F5F9" font-size="16" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">职业交易系统四步闭环</text>
+  <text x="28" y="54" fill="#94A3B8" font-size="12" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">把 22 课沉淀为可重复执行的下单检查清单与复盘迭代引擎</text>
+  <line x1="28" y1="64" x2="812" y2="64" stroke="#273449" stroke-width="1"/>
+
+<rect x="46" y="118" width="166" height="206" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="46" y="118" width="166" height="3" rx="1.5" fill="#22D3EE" opacity="0.85"/><text x="60" y="142" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">01 · 环境定调</text>
+<text x="129" y="190" fill="#22D3EE" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">趋势结构 + 威科夫阶段</text>
+<text x="129" y="240" fill="#94A3B8" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">只做顺大势与清晰阶段</text>
+<line x1="214" y1="220" x2="238" y2="220" stroke="#94A3B8" stroke-width="2"/>
+<polygon points="238,215 245,220 238,225" fill="#94A3B8"/>
+<rect x="240" y="118" width="166" height="206" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="240" y="118" width="166" height="3" rx="1.5" fill="#F59E0B" opacity="0.85"/><text x="254" y="142" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">02 · 关键位置</text>
+<text x="323" y="190" fill="#F59E0B" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">S/R 互换 + 黄金分割</text>
+<text x="323" y="240" fill="#94A3B8" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">拒绝在真空中间随意开仓</text>
+<line x1="408" y1="220" x2="432" y2="220" stroke="#94A3B8" stroke-width="2"/>
+<polygon points="432,215 439,220 432,225" fill="#94A3B8"/>
+<rect x="434" y="118" width="166" height="206" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="434" y="118" width="166" height="3" rx="1.5" fill="#10B981" opacity="0.85"/><text x="448" y="142" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">03 · 扳机与风控</text>
+<text x="517" y="190" fill="#10B981" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">K线/MACD + 以损定仓</text>
+<text x="517" y="240" fill="#94A3B8" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">单笔风险 ≤ 1%–2% 账户</text>
+<line x1="602" y1="220" x2="626" y2="220" stroke="#94A3B8" stroke-width="2"/>
+<polygon points="626,215 633,220 626,225" fill="#94A3B8"/>
+<rect x="628" y="118" width="166" height="206" rx="10" fill="#0F172A" stroke="#273449" stroke-width="1"/><rect x="628" y="118" width="166" height="3" rx="1.5" fill="#A78BFA" opacity="0.85"/><text x="642" y="142" fill="#F1F5F9" font-size="13" font-weight="600" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">04 · 过程复盘</text>
+<text x="711" y="190" fill="#A78BFA" font-size="11.5" font-weight="600" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">四象限日志 + AI 复盘</text>
+<text x="711" y="240" fill="#94A3B8" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">按纪律打分而非只看盈亏</text>
+<text x="420" y="358" fill="#94A3B8" font-size="11" text-anchor="middle" font-family="'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">长期正期望公式：Expectancy = 胜率 × 平均盈利(R) − 败率 × 1R</text>
+</svg>

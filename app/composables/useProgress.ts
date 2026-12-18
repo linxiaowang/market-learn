@@ -1,174 +1,207 @@
-import type { SectionId } from '#shared/curriculum'
 import {
-  PROGRESS_STORAGE_KEY,
-  emptyProgress,
-  getSectionProgress,
-  isProgressState,
-  mergeProgress,
-  type ProgressState,
-  type SectionStatus
+  createEmptyLearningState,
+  isLearningState,
+  mergeLearningStates,
+  questionKey,
+  sectionKey,
+  type LearningState,
+  type WrongQuestionRecord
 } from '#shared/progress'
+import { COURSES, coursesInStage, TOTAL_LESSONS, type CourseStageId } from '#shared/curriculum'
+
+const STORAGE_KEY = 'market-learn:state:v2'
 
 export function useProgress() {
-  const { user } = useAuth()
-  const progress = useState<ProgressState>('learning-progress', emptyProgress)
-  const ready = useState('learning-progress-ready', () => false)
-  const syncing = useState('learning-progress-syncing', () => false)
+  const state = useState<LearningState>('learning-state', () => createEmptyLearningState())
+  const ready = useState('learning-state-ready', () => false)
 
-  function loadLocal(): ProgressState {
-    if (!import.meta.client) {
-      return emptyProgress()
-    }
+  function readLocal(): LearningState {
+    if (!import.meta.client) return createEmptyLearningState()
     try {
-      const raw = localStorage.getItem(PROGRESS_STORAGE_KEY)
-      if (!raw) {
-        return emptyProgress()
-      }
+      const raw = localStorage.getItem(STORAGE_KEY)
+      if (!raw) return createEmptyLearningState()
       const parsed = JSON.parse(raw) as unknown
-      return isProgressState(parsed) ? parsed : emptyProgress()
+      return isLearningState(parsed) ? parsed : createEmptyLearningState()
     } catch {
-      return emptyProgress()
+      return createEmptyLearningState()
     }
   }
 
-  function saveLocal(next: ProgressState) {
-    if (!import.meta.client) {
-      return
+  function writeLocal(next: LearningState) {
+    if (!import.meta.client) return
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(next))
+    } catch {
+      // ignore quota errors
     }
-    localStorage.setItem(PROGRESS_STORAGE_KEY, JSON.stringify(next))
   }
 
-  async function loadServer(): Promise<ProgressState> {
-    const result = await $fetch<{ progress: ProgressState }>('/api/progress')
-    return result.progress
-  }
-
-  async function saveServer(next: ProgressState) {
-    await $fetch('/api/progress', { method: 'PUT', body: next })
-  }
-
-  async function preloadServer() {
-    progress.value = await loadServer()
-  }
-
-  async function init() {
-    const local = loadLocal()
-
-    if (user.value) {
-      let server: ProgressState
-      try {
-        server = await loadServer()
-      } catch {
-        server = progress.value
-      }
-      const merged = mergeProgress(local, server)
-      progress.value = merged
-      saveLocal(merged)
-      await saveServer(merged)
-    } else {
-      progress.value = local
+  function commit(mutator: (draft: LearningState) => void) {
+    const draft: LearningState = {
+      completedLessons: [...state.value.completedLessons],
+      completedSections: [...state.value.completedSections],
+      wrongQuestions: { ...state.value.wrongQuestions },
+      notes: { ...state.value.notes },
+      updatedAt: Date.now()
     }
+    mutator(draft)
+    state.value = draft
+    writeLocal(draft)
+  }
 
+  function init() {
+    state.value = readLocal()
     ready.value = true
   }
 
-  async function persist(next: ProgressState) {
-    progress.value = next
-    saveLocal(next)
-    if (user.value && import.meta.client) {
-      syncing.value = true
-      try {
-        await saveServer(next)
-      } finally {
-        syncing.value = false
+  function exportStateJson(): string {
+    return JSON.stringify(state.value, null, 2)
+  }
+
+  function importStateJson(raw: string): { ok: boolean, message: string } {
+    try {
+      const parsed = JSON.parse(raw) as unknown
+      if (!isLearningState(parsed)) {
+        return { ok: false, message: '备份文件格式无效，请选择本站导出的 JSON 文件。' }
       }
-    }
-  }
-
-  async function touchSection(courseSlug: string, sectionId: SectionId, status?: SectionStatus) {
-    const now = Date.now()
-    const current = getSectionProgress(progress.value, courseSlug, sectionId)
-    let nextStatus: SectionStatus = current?.status ?? 'unstarted'
-
-    if (status) {
-      if (!(current?.status === 'completed' && status !== 'completed')) {
-        nextStatus = status
+      const merged = mergeLearningStates(state.value, parsed)
+      state.value = merged
+      writeLocal(merged)
+      return {
+        ok: true,
+        message: `已成功合并：${merged.completedLessons.length} 节已掌握课程、${Object.keys(merged.notes).length} 篇笔记。`
       }
-    } else if (nextStatus === 'unstarted') {
-      nextStatus = 'in_progress'
+    } catch {
+      return { ok: false, message: 'JSON 解析失败，请检查文件内容。' }
     }
-
-    const next: ProgressState = {
-      version: 1,
-      courses: {
-        ...progress.value.courses,
-        [courseSlug]: {
-          sections: {
-            ...(progress.value.courses[courseSlug]?.sections ?? {}),
-            [sectionId]: {
-              status: nextStatus,
-              updatedAt: now,
-              answers: current?.answers
-            }
-          }
-        }
-      },
-      last: { courseSlug, sectionId, at: now }
-    }
-
-    await persist(next)
   }
 
-  async function saveAnswer(
-    courseSlug: string,
-    sectionId: SectionId,
-    questionId: string,
-    choice: number
-  ) {
-    const now = Date.now()
-    const current = getSectionProgress(progress.value, courseSlug, sectionId)
-    const next: ProgressState = {
-      version: 1,
-      courses: {
-        ...progress.value.courses,
-        [courseSlug]: {
-          sections: {
-            ...(progress.value.courses[courseSlug]?.sections ?? {}),
-            [sectionId]: {
-              status: current?.status ?? 'in_progress',
-              updatedAt: now,
-              answers: {
-                ...(current?.answers ?? {}),
-                [questionId]: { choice, at: now }
-              }
-            }
-          }
-        }
-      },
-      last: { courseSlug, sectionId, at: now }
-    }
-    await persist(next)
+  function isLessonCompleted(slug: string): boolean {
+    return state.value.completedLessons.includes(slug)
   }
 
-  async function mergeOnLogin() {
-    if (!user.value) {
-      return
-    }
-    const local = loadLocal()
-    const server = await loadServer()
-    const merged = mergeProgress(local, server)
-    await persist(merged)
+  function toggleLessonCompleted(slug: string) {
+    commit((draft) => {
+      const idx = draft.completedLessons.indexOf(slug)
+      if (idx >= 0) {
+        draft.completedLessons.splice(idx, 1)
+      } else {
+        draft.completedLessons.push(slug)
+      }
+    })
   }
+
+  function markSectionDone(slug: string, sectionId: string) {
+    const key = sectionKey(slug, sectionId)
+    if (state.value.completedSections.includes(key)) return
+    commit((draft) => {
+      draft.completedSections.push(key)
+    })
+  }
+
+  function recordWrongQuestion(slug: string, questionId: string, selectedIndex: number) {
+    const key = questionKey(slug, questionId)
+    commit((draft) => {
+      const prev = draft.wrongQuestions[key]
+      draft.wrongQuestions[key] = {
+        key,
+        slug,
+        questionId,
+        selectedIndex,
+        attempts: (prev?.attempts ?? 0) + 1,
+        resolved: false,
+        updatedAt: Date.now()
+      }
+    })
+  }
+
+  function markWrongResolved(key: string, resolved = true) {
+    const existing = state.value.wrongQuestions[key]
+    if (!existing) return
+    commit((draft) => {
+      draft.wrongQuestions[key] = {
+        ...existing,
+        resolved,
+        updatedAt: Date.now()
+      }
+    })
+  }
+
+  function removeWrongQuestion(key: string) {
+    commit((draft) => {
+      draft.wrongQuestions = Object.fromEntries(
+        Object.entries(draft.wrongQuestions).filter(([k]) => k !== key)
+      )
+    })
+  }
+
+  function saveNote(slug: string, text: string) {
+    commit((draft) => {
+      if (text.trim()) {
+        draft.notes[slug] = text
+      } else {
+        draft.notes = Object.fromEntries(
+          Object.entries(draft.notes).filter(([k]) => k !== slug)
+        )
+      }
+    })
+  }
+
+  function getNote(slug: string): string {
+    return state.value.notes[slug] ?? ''
+  }
+
+  const completedCount = computed(() => state.value.completedLessons.length)
+  const overallPercent = computed(() =>
+    TOTAL_LESSONS > 0 ? Math.round((completedCount.value / TOTAL_LESSONS) * 100) : 0
+  )
+
+  const unresolvedWrongList = computed<WrongQuestionRecord[]>(() =>
+    Object.values(state.value.wrongQuestions)
+      .filter(r => !r.resolved)
+      .sort((a, b) => b.updatedAt - a.updatedAt)
+  )
+
+  const allWrongList = computed<WrongQuestionRecord[]>(() =>
+    Object.values(state.value.wrongQuestions).sort((a, b) => b.updatedAt - a.updatedAt)
+  )
+
+  const notesCount = computed(() => Object.keys(state.value.notes).length)
+
+  function stageProgress(stageId: CourseStageId) {
+    const list = coursesInStage(stageId)
+    const done = list.filter(c => state.value.completedLessons.includes(c.slug)).length
+    return {
+      done,
+      total: list.length,
+      percent: list.length > 0 ? Math.round((done / list.length) * 100) : 0
+    }
+  }
+
+  const nextRecommendedCourse = computed(() => {
+    return COURSES.find(c => !state.value.completedLessons.includes(c.slug)) ?? COURSES[0]!
+  })
 
   return {
-    progress,
+    state,
     ready,
-    syncing,
-    preloadServer,
     init,
-    persist,
-    touchSection,
-    saveAnswer,
-    mergeOnLogin
+    exportStateJson,
+    importStateJson,
+    isLessonCompleted,
+    toggleLessonCompleted,
+    markSectionDone,
+    recordWrongQuestion,
+    markWrongResolved,
+    removeWrongQuestion,
+    saveNote,
+    getNote,
+    completedCount,
+    overallPercent,
+    unresolvedWrongList,
+    allWrongList,
+    notesCount,
+    stageProgress,
+    nextRecommendedCourse
   }
 }
